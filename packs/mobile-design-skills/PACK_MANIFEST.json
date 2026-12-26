@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "pack_id": "mobile-design-skills",
+  "source_repo": "ivan-magda/mobile-design-skills",
+  "commit_sha": "441999e0a438b9cd7e375540b9ff7f6d98934d40",
+  "commit_date": "2026-12-20T14:20:30+03:00",
+  "audited_at": "2026-12-25T04:56:35.417785+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "Pure Markdown (0 scripts, 0 critical, 0 review hits). Android Material 3 Expressive + iOS Liquid Glass.",
+  "licenses": [
+    "LICENSE"
+  ],
+  "skills": [
+    {
+      "path": "plugin/skills/mobile-design-android/SKILL.md",
+      "name": "mobile-design-android"
+    },
+    {
+      "path": "plugin/skills/mobile-design-ios/SKILL.md",
+      "name": "mobile-design-ios"
+    }
+  ],
+  "files": {
+    "LICENSE": "f12998021e7d9e3eec51f38dda0867e3db2ece2327f3182f1e55445e28c681f0",
+    "plugin/skills/mobile-design-android/SKILL.md": "f91082a125669c7fb5392bb66d2fbe9270f87939ab0c5f3b77c4bc270eef233e",
+    "plugin/skills/mobile-design-ios/SKILL.md": "3327ee299f0eba3120dc7284ff53c93ae61a66ae0fe5a81b93f2aba64782c442"
+  }
+}

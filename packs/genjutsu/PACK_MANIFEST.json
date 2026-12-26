@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "pack_id": "genjutsu",
+  "source_repo": "AThevon/genjutsu",
+  "commit_sha": "49f988cbb1a81b83ce9637debc15b025e660a179",
+  "commit_date": "2026-12-23T04:04:31+01:00",
+  "audited_at": "2026-12-25T04:56:36.895659+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "0 critical hits; build/eval shell scripts excluded. Skipped _jutsu/ui-ux-pro-max to avoid duplicating global ui-ux-pro-max.",
+  "licenses": [
+    "LICENSE",
+    "skills/_jutsu/ui-ux-pro-max/LICENSE-upstream.txt"
+  ],
+  "skills": [
+    {
+      "path": "skills/_jutsu/canvas-generative/SKILL.md",
+      "name": "canvas-generative"
+    },
+    {
+      "path": "skills/_jutsu/compose-graphics/SKILL.md",
+      "name": "compose-graphics"
+    },
+    {
+      "path": "skills/_jutsu/compose-motion/SKILL.md",
+      "name": "compose-motion"
+    },
+    {
+      "path": "skills/_jutsu/compose-multiplatform/SKILL.md",
+      "name": "compose-multiplatform"
+    },
+    {
+      "path": "skills/_jutsu/css-native/SKILL.md",
+      "name": "css-native"
+    },
+    {
+      "path": "skills/_jutsu/design-audit/SKILL.md",
+      "name": "design-audit"
+    },
+    {
+      "path": "skills/_jutsu/desktop-principles/SKILL.md",
+      "name": "desktop-principles"
+    },
+    {
+      "path": "skills/_jutsu/framer-motion/SKILL.md",
+      "name": "framer-motion"
+    },
+    {
+      "path": "skills/_jutsu/gsap/SKILL.md",
+      "name": "gsap"
+    },
+    {
+      "path": "skills/_jutsu/mobile-principles/SKILL.md",
+      "name": "mobile-principles"
+    },
+    {
+      "path": "skills/_jutsu/motion-principles/SKILL.md",
+      "name": "motion-principles"
+    },
+    {
+      "path": "skills/_jutsu/orchestration/SKILL.md",
+      "name": "orchestration"
+    },
+    {
+      "path": "skills/_jutsu/room/SKILL.md",
+      "name": "room"
+    },
+    {
+      "path": "skills/_jutsu/swiftui-graphics/SKILL.md",
+      "name": "swiftui-graphics"
+    },
+    {
+      "path": "skills/_jutsu/swiftui-motion/SKILL.md",
+      "name": "swiftui-motion"
+    },
+    {
+      "path": "skills/_jutsu/tells/SKILL.md",
+      "name": "tells"
+    },
+    {
+      "path": "skills/_jutsu/threejs-r3f/SKILL.md",
+      "name": "threejs-r3f"
+    },
+    {
+      "path": "skills/_jutsu/webgl-surface/SKILL.md",
+      "name": "webgl-surface"
+    },
+    {
+      "path": "skills/bunshin/SKILL.md",
+      "name": "bunshin"
+    },
+    {
+      "path": "skills/cast/SKILL.md",
+      "name": "cast"
+    },
+    {
+      "path": "skills/kai/SKILL.md",
+      "name": "kai"
+    },
+    {
+      "path": "skills/paint/SKILL.md",
+      "name": "paint"
+    }
+  ],
+  "files": {
+    "LICENSE": "2bf6ea5895699c1dc142a9d3446481c95f8d65141676443d05ada30e711bea68",
+    "skills/_jutsu/VERSIONS.md": "5b8a218ead132ce8e23318246820c79555bdbe259a2355a01dbfee744a79e084",
+    "skills/_jutsu/canvas-generative/SKILL.md": "4f3ee1d4cee6551168af5d6a207adb0a86aef2e83b3dd0fb9c9496e51b104de1",
+    "skills/_jutsu/canvas-generative/references/algorithms.md": "dc33ac2bda477c4ada4350117448e2a7955cd4b33721c2525307fe03173c0a7e",
+    "skills/_jutsu/compose-graphics/SKILL.md": "dbbaca80cc0a3a8a522d5c7dc6168832b3f1271583793ced829337131c244cc1",
+    "skills/_jutsu/compose-graphics/references/agsl-recipes.md": "5d223a06a6c31779692923983fd858b1192e77f61356708799d22df0b528d262",
+    "skills/_jutsu/compose-graphics/references/canvas-generative.md": "11369e63653f720cbd35f7200d1ca567f7f9d020747b4fea6d611b92eab915c1",
+    "skills/_jutsu/compose-graphics/references/m3-expressive-deep.md": "ea5c5f9e00f909e43609c67162c2c02a77df6055e6d3fbd9841514d9ea143aab",
+    "skills/_jutsu/compose-motion/SKILL.md": "edc61ec8d6c5962908ee46f44182ec45464b9027ead03949f67c959de92b9496",
+    "skills/_jutsu/compose-motion/references/gestures-compose.md": "7830a605af815ffd5c2777a30c89ff587b9a8f078b35df57cc05a00ff188a2e1",
+    "skills/_jutsu/compose-motion/references/recomposition-and-anim.md": "fb65f83393eb95e02218bd0d5ce82e4a23051db27bf5d78faae3d2b394f748d3",
+    "skills/_jutsu/compose-motion/references/shared-transitions.md": "548c766c653b2e23934df0485e3b5eb66d6c32385bfc59368a15102a6ee92898",
+    "skills/_jutsu/compose-multiplatform/SKILL.md": "26178fb89941cec06688fa928014704d0298b2d9b9864e4fa13a93c0d0ec0072",
+    "skills/_jutsu/compose-multiplatform/references/cmp-interop.md": "c2843590f487e5696e9b7b50ae16a71371aaca39b8db272c2c3953bea8bbf14e",
+    "skills/_jutsu/compose-multiplatform/references/cmp-platform-quirks.md": "c55a1d6284c895d0b5ff5713c4f3099c4f12afd4aac84cd96c006187441f8d7a",
+    "skills/_jutsu/css-native/SKILL.md": "28d04d4e2a187af9380878fe732ef0162587e772bb2a89fd926e3054cf73446c",
+    "skills/_jutsu/css-native/references/modern-css.md": "0c74539efef11850ae1fc6f78412ae506b093f847d11de125078d10319c26411",
+    "skills/_jutsu/design-audit/SKILL.md": "688ef0b8427657c444bf1e220f2502d001d9b0c82f569199abe3fb85f7ca4cce",
+    "skills/_jutsu/design-audit/scripts/audit.py": "6685f026584c94971bd0e5cae4605ba6b4b22c695c8afc35fe2dbb85ee507e40",
+    "skills/_jutsu/design-audit/scripts/tests/test_audit.py": "4c24f487fdfa44b4e0f1b5d165c3727a2e3ebe77e034a8cc961df800970bcd99",
+    "skills/_jutsu/desktop-principles/SKILL.md": "b5b2cd5032cd5d542e52171fd4382c36f248ee876590168a3fbe32039587a1a3",
+    "skills/_jutsu/desktop-principles/references/keyboard-patterns.md": "5be8dbb0a8020d547f8302666eab19587d0d86298f65f82b9584012841c23699",
+    "skills/_jutsu/desktop-principles/references/multi-window.md": "d3c22484cd27f07c75f1a80817db849c87ae49a8087123510921cc22808deb72",
+    "skills/_jutsu/framer-motion/SKILL.md": "9caf96a593808a91f825bb7ade3dee5bfc56da5b1489cf072e81dfc7e3a2b87b",
+    "skills/_jutsu/framer-motion/references/api.md": "6a65552333c07ec1ea7dda4418a3448f68f287537b4c9834e291b277b0727a4c",
+    "skills/_jutsu/gsap/SKILL.md": "1fe08ecd446b01163af8f1739fe1cd1b6eb8db5ed59804c8ed04e356c4d52738",
+    "skills/_jutsu/gsap/references/core.md": "e2d0bbbef244f445eccf56d0c88018998ba994c754be8db2b67493a717f9836a",
+    "skills/_jutsu/gsap/references/plugins.md": "7d102606507f82ac5f4133a040e732d0ed34d47e95f61a1a2efa4222d4583a17",
+    "skills/_jutsu/gsap/references/scrolltrigger.md": "b0a0b54558f16e35395972e7ce5c7892936f1820c84dd319bbf791c93579cf0a",
+    "skills/_jutsu/gsap/references/timeline.md": "889fc3e1f7d54ffa105f2271cbde35a6daa27ab32aaa2f3d9ebcb1d9fdc40578",
+    "skills/_jutsu/mobile-principles/SKILL.md": "68f61f24a6cd53cf6eacef432da90fd682e709d075cbc4d524462f58dbf2c405",
+    "skills/_jutsu/mobile-principles/references/accessibility-mobile.md": "74bf56cc3dc7c6fa084f8cc39b92deeacb9adae720aca139fad0b3b0cd10ce12",
+    "skills/_jutsu/mobile-principles/references/gestures-deep.md": "2b4a6a9ae5602f71c78d02615b3a6484371d42bf647819febc0585c0e87f1bb8",
+    "skills/_jutsu/motion-principles/SKILL.md": "59ba9906ac7bf53dc16cd71f43be925b744e38368a23e8a1e15e44dd10d1dae5",
+    "skills/_jutsu/motion-principles/references/designers.md": "954624113d6cacf67e7fd0ced9fc1e12e5cc6c0b2f2ea64da03bbcfda6cf7582",
+    "skills/_jutsu/motion-principles/references/easing-guide.md": "d72cbeb896cd9f3125a09bf6ea00e1354924932954323be34fbe81430d23d2bb",
+    "skills/_jutsu/motion-principles/references/enter-exit-recipes.md": "9fa2f2b2b623db0003b8648d02a39910650aa9b36b308bcbbde6943932edf627",
+    "skills/_jutsu/orchestration/SKILL.md": "17fb9ad1eea9ed2c1e65f4d82368953089a152a500a8657dcb5d64147eecff48",
+    "skills/_jutsu/orchestration/references/evidence.md": "70d757be1432257474c422cb66be334017b01aaafbfb4391e3b40db417651d29",
+    "skills/_jutsu/orchestration/references/impeccable.md": "5a607e600de1c9de89593fb118ae86c9d44fc304e950ac0846fc84cc231021cb",
+    "skills/_jutsu/orchestration/references/material.md": "12d17ca06fd0d139085fa410628374bc727275c171283984daa904969586928a",
+    "skills/_jutsu/orchestration/scripts/brief.mjs": "5ecd4f7f60f15ed8c48138e6751baa406ad4c0cac234db03e57a3d467f05ff1a",
+    "skills/_jutsu/orchestration/scripts/shoot.mjs": "179e908036dd2b53894018e102c714a36976190adc816fb696498ce5f35024bc",
+    "skills/_jutsu/orchestration/workflows/build.js": "eaf27ba6ea4dfea39c63adce0cc8667ce4df5c5074a809370fd0b014090aa826",
+    "skills/_jutsu/orchestration/workflows/refine.js": "c9321983beb4170a92edb21707a538cd3697c9958618017b9d6960c6cf8f937e",
+    "skills/_jutsu/orchestration/workflows/research.js": "5df15268441c13b6c2f5310a92d77240528c2e9ff6d6dc8552ff4a0353c088cb",
+    "skills/_jutsu/orchestration/workflows/review.js": "d3b701331c49c33b0ab93ba3f80220d2a6180b64fc03c465a9385bb394504f89",
+    "skills/_jutsu/orchestration/workflows/verdict.js": "e07cb8a8295ec2ebc4c6d01f7627367af6fd45743a13749b091d293cd7bae81e",
+    "skills/_jutsu/room/SKILL.md": "901ae980269a5d551c49d4c3530931c87e57ce2e9af618e61fe552f1ce8181f8",
+    "skills/_jutsu/room/app/boot.js": "75837b15070e26050fff9f11077637f05a94aa8e05576be2dddc86a807fa7e2c",
+    "skills/_jutsu/room/app/core.js": "4dc1655e2ad5d1a321e84c99c942df47f2a04a093b3c61387ee2e0b2aaed2d57",
+    "skills/_jutsu/room/app/ease.js": "6d608e9e4837bbd05ec1cb3b1640211976ab3f8da855ddfcd569299773a54f6c",
+    "skills/_jutsu/room/app/fonts/OFL.txt": "d722bee83758fccd9fb7c5b0da666822573a9b42d83b37ac7e922a69d574f62c",
+    "skills/_jutsu/room/app/fonts/jetbrains-mono-500-latin.woff2": "615a7673d37b1dd624e2deeb572a1a238f9b32981bf3fc44f87aa14f3bd7d04b",
+    "skills/_jutsu/room/app/fonts/zen-kaku-gothic-new-500-latin.woff2": "e4ab8e9dc6984461551cf416f31f8e976cccee7359464ba4b86163c62d233251",
+    "skills/_jutsu/room/app/fonts/zen-kaku-gothic-new-700-latin.woff2": "3be1f563567099c0b7350440246e5861621da99e68900890978d5824dead5f4c",
+    "skills/_jutsu/room/app/fonts/zen-kaku-gothic-new-900-kanji.woff2": "fa5b8a2ce02ea63405590e1a0182d30742edebf96e62a0a85caf472cec38f2a5",
+    "skills/_jutsu/room/app/index.html": "81920f60e01582bd8f9ea1c0b412bbb5d6898f4abf44f2234c6bd80ada3f59c8",
+    "skills/_jutsu/room/app/motion.js": "7ca62cb07f1f886212acdb8674ac4b5b230345ce2e85a30bd8932bd7440c40ba",
+    "skills/_jutsu/room/app/room.css": "b18edf88d7286fc5c4fdaec821eebcc251783ee58391c24e7ff4d0b40574e0ff",
+    "skills/_jutsu/room/app/rules.js": "e412f581f2395aa69ec1c6c47496acf0bde3f14ae97cf83446c3e9bddb9736b5",
+    "skills/_jutsu/room/app/sheets.js": "7b0a342737499315b60412359c24433629cb79f75f61379bf01c07c2bf3739b4",
+    "skills/_jutsu/room/examples/choice.json": "578bc06eb64eede2b35faebef2c3951a0461e1321ab4817f44339017559534d9",
+    "skills/_jutsu/room/examples/compare.json": "8ad0b2957bafe0eacf29b95b83b763fcc564c79491491f18e771e25ceb0179fb",
+    "skills/_jutsu/room/examples/directions.json": "1ce1436024b62bdae0909c8886efb2ee22c5641d28b530e01c43227faee69308",
+    "skills/_jutsu/room/examples/identity.json": "81e592a647d3e565c1ba2b274b2a4284260575068c51dec6b84d796f77cfc1b6",
+    "skills/_jutsu/room/examples/motion-card.json": "714d303b3f7e57b1f1f78457670374ffc8f3dbe7359e90beafe38eee124d484e",
+    "skills/_jutsu/room/examples/report.json": "8e1d9f25711fbc6e6e0562c0b3119ce3f10977d83789756a910d5ab1fc6c0697",
+    "skills/_jutsu/room/examples/system.json": "91a5bf0dcc3838f625bd97801efd802b0cfdbd71f484c2a8022f951130b75b53",
+    "skills/_jutsu/room/examples/variants-list.json": "9d372242070fa7202f130e541ddcd2cfb2820e8a413ae64d1ac2c42fa44b9593",
+    "skills/_jutsu/room/references/sheets.md": "1938afb481dd555c97459cc1fd56a9159160a8075abee576dd57fe9a055dcf9c",
+    "skills/_jutsu/room/scripts/impeccable.mjs": "b2e871f61f256153e90dc44c37e00f008fd681ab3f4cb20dcf36233a03d7253e",
+    "skills/_jutsu/room/scripts/room.mjs": "f2f4760c188852b7e78918b1f72282860f82913451bd9426bcb32c879fa5ca95",
+    "skills/_jutsu/room/scripts/schema.mjs": "f64762e9af31422741b705e2eceaf4982827563d3d231c71be23262dd99caa2c",
+    "skills/_jutsu/swiftui-graphics/SKILL.md": "7ada092794095de2fb53bae9a3310e6be31456b1c8d32b5e4aefa69eb1933c50",
+    "skills/_jutsu/swiftui-graphics/references/canvas-swiftui.md": "654b5211f083ddf524ebdbaf620636aff50cdc1f84e0d9dabdd97da82f7d4e59",
+    "skills/_jutsu/swiftui-graphics/references/liquid-glass-deep.md": "de2f7575a02e2c2bef94af9db4f5717eefa22d6c5ffdb574e9f5759eb52a9656",
+    "skills/_jutsu/swiftui-graphics/references/metal-recipes.md": "c788b7a809d3f98800d68414c513b2cc86dcf7ea38049d13952d89492e372b99",
+    "skills/_jutsu/swiftui-motion/SKILL.md": "3ea45ad81905a62f799eeba251e5b3f7f29d2225c1021e20a1e36da4c4e00e85",
+    "skills/_jutsu/swiftui-motion/references/gestures-swiftui.md": "690502f77f7c52d76b8aac632d1f6e5af9f410e39a93d12172ebd7c009540a9b",
+    "skills/_jutsu/swiftui-motion/references/phase-keyframe-deep.md": "960ed750c467a4a09b112c3e962395ee619997380159760329be36b417dcb16f",
+    "skills/_jutsu/swiftui-motion/references/springs-cheatsheet.md": "3ed04f62ccfad99cf423ee8968c525caee7498a02fbc874a3ce64b6d40f005df",
+    "skills/_jutsu/tells/SKILL.md": "733295d9fa7036d2d77225db385c1d2a74e1b2e0ef2379d86be8fb2ce243d0c3",
+    "skills/_jutsu/tells/references/web.md": "a06dd45adebef413eb1d12824e729c4f04893d3386bff1b687d19a3c545f6415",
+    "skills/_jutsu/threejs-r3f/SKILL.md": "2ed5db43dd051cd7f14cd2673eee4214c8c07bc6758fc8c6d204b6e77a4a539f",
+    "skills/_jutsu/threejs-r3f/references/scene-setup.md": "9df05cef7b8dfd93f0b4832932911ffdbf2805c0267cb4b63695ae5fea3f552b",
+    "skills/_jutsu/threejs-r3f/references/shaders.md": "d575f2d2bce2a58784c35c3a615b3e7f6789e44f3ccdbb992f2f105286eba91c",
+    "skills/_jutsu/webgl-surface/SKILL.md": "d31a5636f7439f24ce0fd0344ffb14430f433c0311592766e73dec1703260ced",
+    "skills/_jutsu/webgl-surface/references/surface.md": "9e442397c428cd0e85f243f888f09d2089f1858ce23a8cfc0ff86d0beb4ba537",
+    "skills/bunshin/SKILL.md": "a5683ab56ac01624a80ce882a6501f5422bb78d1df936cf40ba4e1e8a7ce6f76",
+    "skills/cast/SKILL.md": "4465d63779da1a6c28e70968fc8fff170896b827c22f1f5182ffd17fcfb3aa6f",
+    "skills/kai/SKILL.md": "f4d26d11609b2d3718fb9194965e01c63edeb6bc091aee6d6d3a568682853c0c",
+    "skills/kai/scripts/kai.mjs": "6101f982f5f543b3f1feab7b8196a458ad164531fdd15751d9e44f2b97d36bd3",
+    "skills/paint/SKILL.md": "2c65bd656cacace7b8eca7cd85963dc3d5483ff6403eb5f4f3a124d25655aa68"
+  }
+}

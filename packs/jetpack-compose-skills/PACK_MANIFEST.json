@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "pack_id": "jetpack-compose-skills",
+  "source_repo": "anhvt52/jetpack-compose-skills",
+  "commit_sha": "6d86fdc95d2b7ffcbd48d4c1c628a1c69f781648",
+  "commit_date": "2026-03-12T12:37:04+07:00",
+  "audited_at": "2026-12-25T04:56:50.278573+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "Pure Markdown (0 scripts, 0 critical, 0 review hits). Daily Compose generation & review complement to android-official.",
+  "licenses": [
+    "LICENSE"
+  ],
+  "skills": [
+    {
+      "path": "modern-jetpack-compose/SKILL.md",
+      "name": "modern-jetpack-compose"
+    }
+  ],
+  "files": {
+    "LICENSE": "60c28aa6e3093d253ccca2af2681802a2ce5e56e057962d3cd10117258aff3df",
+    "modern-jetpack-compose/SKILL.md": "fe1c71686a9cda96a4a3a8f015463eacd3fc1a30a934db610895373d56d149ce",
+    "modern-jetpack-compose/agents/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "modern-jetpack-compose/agents/openai.yaml": "07967513e16b6e4d090cf04d3f07877bf22d30f7824faf7f46b4c76c75b96774",
+    "modern-jetpack-compose/references/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "modern-jetpack-compose/references/accessibility.md": "4601e11a5130ca8de7c13df232578788b4daaae829da83eed683491b1b440021",
+    "modern-jetpack-compose/references/api.md": "bd8dcb222f32efc8728a0193442a2d14d637f52f06b357c3fb1c8e600abe4899",
+    "modern-jetpack-compose/references/composables.md": "0220d21a1560476c6efe732114c36340a94cf5e043b3769a3d270507a6dc9643",
+    "modern-jetpack-compose/references/design.md": "fb13f1439bb4a78875a18f9cee6841a33e63a059ce97c1281457e77f78bef6f4",
+    "modern-jetpack-compose/references/effects.md": "3ad5ba20a034668e0e5ada041ccd174ca3e6971636e9b9a36a251b5bc2f6c52d",
+    "modern-jetpack-compose/references/hygiene.md": "630e029116b470eacf5a60068368dca4d1a4815040fdc79d6734327200964645",
+    "modern-jetpack-compose/references/kotlin.md": "8056342c4a06f40c789f853d221a0c60f666ee22320f01f0507855f5a723386d",
+    "modern-jetpack-compose/references/navigation.md": "17a0e6f8e99a2beb45f1ef5ef6a54f1ba1a8feaee8b48781ff86f0422823edf0",
+    "modern-jetpack-compose/references/performance.md": "7e8a0a7575d6ed156f60ec0c675d0b3b6d4e7bd1ecf1754f3cbd90f218485761",
+    "modern-jetpack-compose/references/recomposition.md": "6ed92fca1439cd27f77d134e3cffa19f48f66bd116764ad9f20333cf36169ead",
+    "modern-jetpack-compose/references/state.md": "f49f972fef296f9bd50401d8255277426f3840b66c85861c0a8b9dfa3cb7e701"
+  }
+}

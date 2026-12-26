@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "pack_id": "mobile-security-skills",
+  "source_repo": "dweinstein/mobile-security-skills",
+  "commit_sha": "5ed153ab38efd0d0a635670faa56c41fe862dd55",
+  "commit_date": "2026-11-29T16:32:35-05:00",
+  "audited_at": "2026-12-25T04:56:50.389184+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "Pure Markdown (0 scripts, 0 critical, 0 review hits). OWASP MASVS/MASTG mobile security review pack.",
+  "licenses": [],
+  "skills": [
+    {
+      "path": "skills/auth-assessment/SKILL.md",
+      "name": "auth-assessment"
+    },
+    {
+      "path": "skills/code-quality-scan/SKILL.md",
+      "name": "code-quality-scan"
+    },
+    {
+      "path": "skills/crypto-review/SKILL.md",
+      "name": "crypto-review"
+    },
+    {
+      "path": "skills/masvs-checklist/SKILL.md",
+      "name": "masvs-checklist"
+    },
+    {
+      "path": "skills/maswe-mapper/SKILL.md",
+      "name": "maswe-mapper"
+    },
+    {
+      "path": "skills/mobile-pentest-plan/SKILL.md",
+      "name": "mobile-pentest-plan"
+    },
+    {
+      "path": "skills/mobile-threat-model/SKILL.md",
+      "name": "mobile-threat-model"
+    },
+    {
+      "path": "skills/network-security-check/SKILL.md",
+      "name": "network-security-check"
+    },
+    {
+      "path": "skills/platform-interaction-review/SKILL.md",
+      "name": "platform-interaction-review"
+    },
+    {
+      "path": "skills/privacy-audit/SKILL.md",
+      "name": "privacy-audit"
+    },
+    {
+      "path": "skills/resilience-assessment/SKILL.md",
+      "name": "resilience-assessment"
+    },
+    {
+      "path": "skills/secure-mobile-dev-guide/SKILL.md",
+      "name": "secure-mobile-dev-guide"
+    },
+    {
+      "path": "skills/secure-storage-audit/SKILL.md",
+      "name": "secure-storage-audit"
+    }
+  ],
+  "files": {
+    "skills/auth-assessment/SKILL.md": "55f9b5a5622a59d3d54dbf0be21110e620567a6a798e513bef8d8aa3d1d072a0",
+    "skills/code-quality-scan/SKILL.md": "532da3ebebb606cd2feafec18e6347eaab25118fded10923eb3ffdfd4f17face",
+    "skills/crypto-review/SKILL.md": "a245a466bbad05440eb2fe0519d57cccb5b9360eed15d5d48b063314817d7331",
+    "skills/masvs-checklist/SKILL.md": "3977f74b11b5e97a094b1de9cb53f8e37a90fbe51ae56c4a2eb6ab0b640cdba0",
+    "skills/maswe-mapper/SKILL.md": "6c04ba358caecf2d8fc1c6cd4a1ad1cbd61849d17d364a3b029861c033729b2a",
+    "skills/mobile-pentest-plan/SKILL.md": "06164960fa78b5d5e769faacc013e921b7e39d37a67328694e9ff5cd6fa7a394",
+    "skills/mobile-threat-model/SKILL.md": "4944aad3ab701bb38868f2cbad94d9d4c3274dcd4cfd54abbce5af32044f9da2",
+    "skills/network-security-check/SKILL.md": "29d7f85c5f65c7214c916c4da4887f356277aa83b93fbe70214a578abb89a6c7",
+    "skills/platform-interaction-review/SKILL.md": "b16ca6cccbfd69362be0fb1fe610355bbc3861a5f84d18f6ad9a316d4aae027c",
+    "skills/privacy-audit/SKILL.md": "3a2429857e382bfe33fdf317449145dc362ed9be2b786bcdffb9f65db5595ff8",
+    "skills/resilience-assessment/SKILL.md": "19407ca87d90c4da3954941d1454dd0540d7b4527136f7d96e5caa9921348fba",
+    "skills/secure-mobile-dev-guide/SKILL.md": "3f640e4ad9b568f98f11381d1cabdde18408fb02b65d0f230c318e6cdb731c4d",
+    "skills/secure-storage-audit/SKILL.md": "3c7e4aa0d92fbce3245149941864fdf7c9bba009f2c282c338c59bb3e3fc8e4c"
+  }
+}

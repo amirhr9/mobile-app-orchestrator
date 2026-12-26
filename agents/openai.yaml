@@ -1,0 +1,13 @@
+interface:
+  display_name: اپ‌ساز (Mobile App Orchestrator)
+  short_description: Coordinate mobile UI/UX, architecture, RTL/Persian QA, security, and release packs
+  default_prompt: Use $mobile-app-orchestrator (اپ‌ساز) to detect the mobile stack, route audited skills per phase, enforce visual/RTL/device/security gates, and report evidence-backed status.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

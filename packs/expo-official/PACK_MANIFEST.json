@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "pack_id": "expo-official",
+  "source_repo": "expo/skills",
+  "commit_sha": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "commit_date": "2026-12-17T16:31:46+01:00",
+  "audited_at": "2026-12-25T04:56:45.592651+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "Official Expo team repo. 0 critical hits; review hits were documentation snippets for .env/EXPO_PUBLIC_/fetch/rm -rf node_modules.",
+  "licenses": [
+    "LICENSE",
+    "plugins/expo/LICENSE",
+    "plugins/expo/skills/expo-animation/LICENSE"
+  ],
+  "skills": [
+    {
+      "path": "plugins/expo/skills/eas-app-stores/SKILL.md",
+      "name": "eas-app-stores"
+    },
+    {
+      "path": "plugins/expo/skills/eas-hosting/SKILL.md",
+      "name": "eas-hosting"
+    },
+    {
+      "path": "plugins/expo/skills/eas-observe/SKILL.md",
+      "name": "eas-observe"
+    },
+    {
+      "path": "plugins/expo/skills/eas-simulator/SKILL.md",
+      "name": "eas-simulator"
+    },
+    {
+      "path": "plugins/expo/skills/eas-update-insights/SKILL.md",
+      "name": "eas-update-insights"
+    },
+    {
+      "path": "plugins/expo/skills/eas-update/SKILL.md",
+      "name": "eas-update"
+    },
+    {
+      "path": "plugins/expo/skills/eas-workflows/SKILL.md",
+      "name": "eas-workflows"
+    },
+    {
+      "path": "plugins/expo/skills/expo-animation/SKILL.md",
+      "name": "expo-animation"
+    },
+    {
+      "path": "plugins/expo/skills/expo-app-clip/SKILL.md",
+      "name": "expo-app-clip"
+    },
+    {
+      "path": "plugins/expo/skills/expo-brownfield/SKILL.md",
+      "name": "expo-brownfield"
+    },
+    {
+      "path": "plugins/expo/skills/expo-data-fetching/SKILL.md",
+      "name": "expo-data-fetching"
+    },
+    {
+      "path": "plugins/expo/skills/expo-design-system/SKILL.md",
+      "name": "expo-design-system"
+    },
+    {
+      "path": "plugins/expo/skills/expo-dev-client/SKILL.md",
+      "name": "expo-dev-client"
+    },
+    {
+      "path": "plugins/expo/skills/expo-dom/SKILL.md",
+      "name": "expo-dom"
+    },
+    {
+      "path": "plugins/expo/skills/expo-examples/SKILL.md",
+      "name": "expo-examples"
+    },
+    {
+      "path": "plugins/expo/skills/expo-module/SKILL.md",
+      "name": "expo-module"
+    },
+    {
+      "path": "plugins/expo/skills/expo-native-ui/SKILL.md",
+      "name": "expo-native-ui"
+    },
+    {
+      "path": "plugins/expo/skills/expo-overview/SKILL.md",
+      "name": "expo-overview"
+    },
+    {
+      "path": "plugins/expo/skills/expo-project-structure/SKILL.md",
+      "name": "expo-project-structure"
+    },
+    {
+      "path": "plugins/expo/skills/expo-router/SKILL.md",
+      "name": "expo-router"
+    },
+    {
+      "path": "plugins/expo/skills/expo-ui/SKILL.md",
+      "name": "expo-ui"
+    },
+    {
+      "path": "plugins/expo/skills/expo-upgrade/SKILL.md",
+      "name": "expo-upgrade"
+    },
+    {
+      "path": "plugins/expo/skills/expo-web-to-native/SKILL.md",
+      "name": "expo-web-to-native"
+    }
+  ],
+  "files": {
+    "LICENSE": "0e19d24423e0904b8a6c340f19358d5c4f9594d2c6b69bf5cb79b13694498e86",
+    "plugins/expo/skills/README.md": "7ac977be563d8218539f083eaf975485ca7353a2a948d0dcffe755a5425c001f",
+    "plugins/expo/skills/eas-app-stores/SKILL.md": "92f831da65494b6b3f361c5e5e3ddb8fcd0aee646c022a21694565adf0867308",
+    "plugins/expo/skills/eas-app-stores/agents/openai.yaml": "2f026573f78b181090a60599933d2c0260d67fc26721e39f0efc115df31ca4b1",
+    "plugins/expo/skills/eas-app-stores/references/app-store-metadata.md": "74f1126524c7d7d72309177f94c5a3df6b6e64a7fcb3a3f986cc858adf9071c1",
+    "plugins/expo/skills/eas-app-stores/references/ios-app-store.md": "991ccdd7f9a6c0eb768b34511c54c6e77ae66e736caa982db7ee1d06f0e50a42",
+    "plugins/expo/skills/eas-app-stores/references/native-ios.md": "bb94a08b47eafba6207071a2df76469e23317e847c3785f19ce5d45c0b5c980b",
+    "plugins/expo/skills/eas-app-stores/references/play-store.md": "4fe8be10dfae0a8d13ddc78d8e84c1142fdc6e3def867dab3951d681a2f72758",
+    "plugins/expo/skills/eas-app-stores/references/testflight.md": "e3c64c10de54d96ec8bd603962fe1fdaa8d76707d5c133ea625a42ec0dfc60b8",
+    "plugins/expo/skills/eas-app-stores/references/workflows.md": "947d8dc5732b75f767a1dc6c663e3a91f0fad4543b7055c5ff17a6e54ccd5cf3",
+    "plugins/expo/skills/eas-app-stores/scripts/status-summary.cjs": "7710336031dfb3fc6c3cbdebc6d376e629188ab8fbc18430c87ce541a3cc016c",
+    "plugins/expo/skills/eas-hosting/SKILL.md": "a85be1e6ef1afeb33168236b900814ee74a8383d55ccee966b17f7e5e0901606",
+    "plugins/expo/skills/eas-hosting/agents/openai.yaml": "34cd0823347cc5bf068740c69c82976f3c5b8974979266ba0b5d96d97d5732be",
+    "plugins/expo/skills/eas-observe/SKILL.md": "f76eabee327fd96169f0f5f1aa28b62d6b7ed9534f6062e300bee592cf8f6579",
+    "plugins/expo/skills/eas-observe/agents/openai.yaml": "076457be47f362582d2c49f759a4d75a028de28f3f6b7ec687f06ed1f731c71c",
+    "plugins/expo/skills/eas-observe/references/library-integrations.md": "63038416140eb8db6cd918a6c0450fe1ce23ceff2f70e7ca8f6bf44411af0ee3",
+    "plugins/expo/skills/eas-observe/references/metrics.md": "9663078691e88ea0a94b3cb050fd8191256fd776dbfb00dfe74b5fc8c0ed49c0",
+    "plugins/expo/skills/eas-observe/references/queries.md": "41936dafd9054b0801c8248b8ac84eaec3178a02018dc84447902eaa728be2dc",
+    "plugins/expo/skills/eas-observe/references/setup.md": "f250e759f90e401ce359de5a680835673fa912a011989c2101eeb908deae6e6a",
+    "plugins/expo/skills/eas-observe/references/third-party.md": "29fbaf539aa4c4de7896681727dbdd7c9b99b4960ed3eabc8624251bbfbc0cb6",
+    "plugins/expo/skills/eas-simulator/SKILL.md": "c6a6860ff80a09cc67658deddb359a19ecac0b5f291f942579aedfd2efc28a2e",
+    "plugins/expo/skills/eas-simulator/agents/openai.yaml": "949349e45166730cdaaedb37225a3d2089f59f7bd324cba1dc476ee2ec56b2e7",
+    "plugins/expo/skills/eas-simulator/references/commands.md": "7c8b4d4e9555bce1fab5b7797a3b441d280519c18054b8a9480e40a4e61341d2",
+    "plugins/expo/skills/eas-simulator/references/controllers.md": "9b60624c559383d9943946ea9d0f44325175b274b8265dfb3542544a5ff8477f",
+    "plugins/expo/skills/eas-simulator/references/devices.md": "05af113d1553dea01a1c636612d277f7a77f8f0583a3bd631111cba1993203f6",
+    "plugins/expo/skills/eas-simulator/references/logs-and-crashes.md": "09b394d3365b89c870b61398cb1a5cc50f91c856bd402cd245c3b37558b89895",
+    "plugins/expo/skills/eas-simulator/references/network-requests.md": "cace5e3dc0430c7d531f51646e200471eef671a8dab68557a7eab14275da3353",
+    "plugins/expo/skills/eas-simulator/references/run-your-app.md": "3e4b7f058a30409897bdb75cec9082e667c68e8b119478db8c213d513bdd064b",
+    "plugins/expo/skills/eas-simulator/references/session-names.md": "1de2d840030459198b436c7c2e2bd536d90c5ba7da84ee2b9ef858e9dd540590",
+    "plugins/expo/skills/eas-simulator/references/simulator-actions.md": "2edd462ba887fe025f8d8e36592548e4e105b4c2ca779c3c7d8ee09a3e64618a",
+    "plugins/expo/skills/eas-simulator/references/troubleshooting.md": "e4252a1c7c7bdfd7ad101b7f350fe026cc274e9cfbcddf07e16d67e3512e45ae",
+    "plugins/expo/skills/eas-update-insights/SKILL.md": "faf69743f22b371adc74a5b4786758304e9e53021fa820afcb81623976b9fb84",
+    "plugins/expo/skills/eas-update-insights/agents/openai.yaml": "4795427b7dae02a243ba2a9a3a25343c2b009f1f53331e1f6a0f0e1bd07d41ac",
+    "plugins/expo/skills/eas-update-insights/references/channel-insights-schema.md": "0152d94746b830f642b6158b646e4b4de25e7eb76b007f6d100de4b1d3746f5a",
+    "plugins/expo/skills/eas-update-insights/references/update-insights-schema.md": "4673947c52f400392e0d47beceece5793b2e9f57ced068fafecb434e7c8e8355",
+    "plugins/expo/skills/eas-update/SKILL.md": "377c5386687c01e2b962c7da06b087f9b0295b9232dba8ad96d79a65903cdd1a",
+    "plugins/expo/skills/eas-update/agents/openai.yaml": "297fedb0086d79492931a4083079f7ed67d31b28b4a6899f5deb42bb1f1a108e",
+    "plugins/expo/skills/eas-workflows/SKILL.md": "a7734a4e48c5fce54dbf7bd45a65cbee4f89598659288a3ecc9bd4198f5b47b3",
+    "plugins/expo/skills/eas-workflows/agents/openai.yaml": "f8b464f78780b2b5be08a49d14bc205eea99d49e0e58e901b7243338a6a789c7",
+    "plugins/expo/skills/eas-workflows/scripts/fetch.js": "b2414cb0973707beef936d812b80390836eae616395162fcbafbb5d259583dd1",
+    "plugins/expo/skills/eas-workflows/scripts/package.json": "dc547dd3fecb86d0c1b8bc0fe8682a670a18390319ce30ceb9c56c3b2ff3c3e3",
+    "plugins/expo/skills/expo-animation/LICENSE": "d24da413cccbc3d844929a1cc08e5ba79385139c0c47c9d5bd0dd2df24ffe15c",
+    "plugins/expo/skills/expo-animation/RECIPES.md": "187a163e030fc1159efb3ccafcdd105657a3ccb5898f807772c74a0ab9d41502",
+    "plugins/expo/skills/expo-animation/SKILL.md": "5df96dd82f059947f1db79699d6a9eac153a81ef72fb691b0d74c13df9512f66",
+    "plugins/expo/skills/expo-animation/agents/openai.yaml": "32105877fed5e87c6661fee73f52cfe0819131a7b3211cccd3b1ea2b6f7aeb13",
+    "plugins/expo/skills/expo-app-clip/SKILL.md": "0a9364b1b158a6cdcd74938cb936d2d89887ee3737aca77357878b035f0f1e93",
+    "plugins/expo/skills/expo-app-clip/agents/openai.yaml": "ac0a205b2ee12661ef01edd16a01f5c455e8d0af67891b52e6c62d7dff84a1af",
+    "plugins/expo/skills/expo-app-clip/references/native-module.md": "0e75ee9052f778abfeb01189ebb188614d0c1df3386d64e28432500bd1e1d43c",
+    "plugins/expo/skills/expo-brownfield/SKILL.md": "e1ac2f458a71a1fa9e83f39ca6b0fab59cb4ddf8a1f88ba7e064f773a11f2425",
+    "plugins/expo/skills/expo-brownfield/agents/openai.yaml": "65edc386f879801949874f4cffdacc2ca43b5d7ece08b5d5e58bc3f427cf3968",
+    "plugins/expo/skills/expo-brownfield/references/brownfield-integrated.md": "b7690a803c86e28d545b3d69369352a21da32e6c3c948b525d70f49c25482d09",
+    "plugins/expo/skills/expo-brownfield/references/brownfield-isolated.md": "2236901e9ce25c30a379209b4b0f0b62a4c5c8790f5f77e6eb67394d58c33bd4",
+    "plugins/expo/skills/expo-brownfield/references/comparison.md": "c89145343a085e66c127365ad199d906794dadba5582b99990ab0cbeb7ae3305",
+    "plugins/expo/skills/expo-brownfield/references/feature-integration.md": "00c1d9d22fb6cef2243e97f62b1e4844987e016c9dd6a61e7b82f61b982087e7",
+    "plugins/expo/skills/expo-brownfield/references/troubleshooting.md": "40c28597c18ce519afd42539df658be419363ce0c977eba4a58a7811dd2caa5e",
+    "plugins/expo/skills/expo-brownfield/references/version-compatibility.md": "f884cedcf7dd20b1cfc074ac732ef13e0687de5ab8827cc9ff649b594576fa4f",
+    "plugins/expo/skills/expo-data-fetching/SKILL.md": "c89ab026eaf54fa7d6ffff05e52e6d28c78079492996ee032709e77c588e4d15",
+    "plugins/expo/skills/expo-data-fetching/agents/openai.yaml": "a17910dbd49a651278449e612d6af573a1165870cbdfa86b82f32ef537cddd88",
+    "plugins/expo/skills/expo-data-fetching/references/expo-router-loaders.md": "566bc189ddf0da7ef6cfd8f739878a3e3add0d203f01c80b83e735a243a194a1",
+    "plugins/expo/skills/expo-data-fetching/references/offline-and-cancellation.md": "bdef8684b76a203ce9ffb7f4de5936eecba5483d2e75a2dcd452e5b35bf7830d",
+    "plugins/expo/skills/expo-design-system/SKILL.md": "35978152a235c62e0a5baae36c6b47d65911bb98c2c05df601420e8609beaabc",
+    "plugins/expo/skills/expo-design-system/agents/openai.yaml": "3e3b789c5ac82daba3f80f76edb2530816d6c3a936d490ba38fc269f758de231",
+    "plugins/expo/skills/expo-design-system/references/audit.md": "7aba9ca4d0dabf872ccd54e56d25907de6ada8fa50e0170a653c04799f81304c",
+    "plugins/expo/skills/expo-design-system/references/native-slop.md": "3217b8e57d5a0e807a68632f3d6cc862ac9083b2bd031b8e01546a20b83c5ec8",
+    "plugins/expo/skills/expo-dev-client/SKILL.md": "b6691d506cf35883dfa7c52f84274179a15bfb9f8a0ced7db61bdc028372758b",
+    "plugins/expo/skills/expo-dev-client/agents/openai.yaml": "44c4c300636892b6b04eb4af7e6d4c6b2b0daeb487536e11b05c540ddcfd7e8f",
+    "plugins/expo/skills/expo-dom/SKILL.md": "7dd3193b02c6fb9b271517ac70ebe4f7603358ed10c105e14b16ee3383456136",
+    "plugins/expo/skills/expo-dom/agents/openai.yaml": "511725b75aad5866f090ee96d840a5756de3ccf0a60e5d2af177c98edcbadd0c",
+    "plugins/expo/skills/expo-examples/SKILL.md": "8ade54f49e7f7314a5a4aea41e94783997e8497a4795e0f5573ecfbaaeede400",
+    "plugins/expo/skills/expo-examples/agents/openai.yaml": "6ed7c8c8f383311d637c4c0bbff4808d59af1e32447f4e82ae3523dbc9636459",
+    "plugins/expo/skills/expo-examples/references/catalog.md": "fef601c3a5a8975f17487409c3bcc0212d046556aa48d1d0e7b6a405df3cbfe6",
+    "plugins/expo/skills/expo-module/SKILL.md": "586f08d38c06c712b1ece1b81418b0e1ae838c2d76a099d990f07fa95ecea1c0",
+    "plugins/expo/skills/expo-module/agents/openai.yaml": "23eac97abba35ed140115c3513f52f7f81e786029ae4a4121a401032260ca221",
+    "plugins/expo/skills/expo-module/references/config-plugin.md": "09f39b1b7dc6e73031d7f2872ac5230720956a31d054357f69d50620fae77017",
+    "plugins/expo/skills/expo-module/references/create-expo-module.md": "b759c19c8ae7bcf83b93e8b81b5962628144357689b2042ec08a8d49d8f6e899",
+    "plugins/expo/skills/expo-module/references/lifecycle.md": "66339c77300c074159d655f43bbb597db714f6695fb89b7c11059a8838c90923",
+    "plugins/expo/skills/expo-module/references/module-config.md": "e0769b06f6fe30bd845b7a5fdb0479c53f553aec63701c6f806ccd996c0192ee",
+    "plugins/expo/skills/expo-module/references/native-module.md": "28a8a535839e4bf073794197a066da7b2573eb0621e70bd9985da5596edd1099",
+    "plugins/expo/skills/expo-module/references/native-view.md": "e080d20b216c3c5db84984635810e9486c34cda57407e3dda65b91bc3cacb146",
+    "plugins/expo/skills/expo-native-ui/SKILL.md": "6823cc6dfda8b9adeef9124443ac3b05484a1d21067d44d94a135de1b39ae5ff",
+    "plugins/expo/skills/expo-native-ui/agents/openai.yaml": "cd9feada71748c88abc18ab6a3199f0ce7ed4c04d15a79a43f0ec9d8ac04b9b7",
+    "plugins/expo/skills/expo-native-ui/references/controls.md": "360d74ae1a858d165b18081ace900e89c0c915515ebebcb2d7630084a26beb5f",
+    "plugins/expo/skills/expo-native-ui/references/gradients.md": "e401012d5255dd762fd936fd1a01f21a59032494a476c1de4bdcf4e9e958803b",
+    "plugins/expo/skills/expo-native-ui/references/icons.md": "3eff4e17c069a48cc93fb43e2e7787bc48fcf4c3f508d6c2cbbc612a6460433c",
+    "plugins/expo/skills/expo-native-ui/references/media.md": "2fc72080e5dda7cca1623e4b58e7dcb3136f8f4297378f9083f567ab4ac574d2",
+    "plugins/expo/skills/expo-native-ui/references/storage.md": "62d6a91f458a7f59eb81ca5279d7d022407749a12e95d70e2046a217230e17c7",
+    "plugins/expo/skills/expo-native-ui/references/visual-effects.md": "4f30237240288a3e939e4d9fc41195306f9a14ed37d00825d757f8026dfc0f82",
+    "plugins/expo/skills/expo-native-ui/references/webgpu-three.md": "055b0b0c37f5bbace58c52c17bdcb5d76a0a2eee78c83b19bbd3aa1767961c81",
+    "plugins/expo/skills/expo-overview/SKILL.md": "8a853b21407f0c4e30dc076534cc939707daec207399ec48a258f1ee146a656f",
+    "plugins/expo/skills/expo-overview/agents/openai.yaml": "0a43927292898ef94b78132cb300ee96bed27fd0d07f9a2a77305db0e4cc0ee2",
+    "plugins/expo/skills/expo-overview/references/launch-without-dev-menu.md": "7c9f0b4bcb163b4a7a7ab9d7659e22856b1725c5c199d9fbe583d6c94591fa79",
+    "plugins/expo/skills/expo-project-structure/SKILL.md": "f4372735837aa527a93884e4397d6458e5531328f9ee0193eec141122f66e558",
+    "plugins/expo/skills/expo-project-structure/agents/openai.yaml": "864aaf5279b3baa5982e1e19418c9cdbd836c1eb948c9095a6df3ca80d549354",
+    "plugins/expo/skills/expo-router/SKILL.md": "d3965bc2d962aff99539a5a69dd82936cc22b7c288f22eeb18c7e57a6d9212e2",
+    "plugins/expo/skills/expo-router/agents/openai.yaml": "4532deea0bd6ad9d00b252b50f6b921e06ba5ffc3599bcbb0857ad25a2bf6b09",
+    "plugins/expo/skills/expo-router/references/form-sheet.md": "f9935982a9dc6f0c926602e30b8deef9e271d5d58db2a8031ca18a690affcc90",
+    "plugins/expo/skills/expo-router/references/route-structure.md": "80992ea08d16c0151dffacd4f31ce1b1cd553e01f4f941bd36d991a978ce274c",
+    "plugins/expo/skills/expo-router/references/search.md": "45a4ccb6d5c2c0d11ed52fb7f9bd50e3e95db33412de655a98f34ce140a831e0",
+    "plugins/expo/skills/expo-router/references/tabs.md": "b0c249c2eeb8f271cbe61ebea033699b0bef625558111b63970ffe4847b0e679",
+    "plugins/expo/skills/expo-router/references/toolbar-and-headers.md": "7bdd70b3f48b9a5b79c24ee1861bf3d078ec39e93f5db7756e695ff92d244760",
+    "plugins/expo/skills/expo-router/references/zoom-transitions.md": "4fddef8ee52e45e64c35f6cc45965d05678b135b26b5eddb116ef1b1fe0527ac",
+    "plugins/expo/skills/expo-ui/SKILL.md": "907c9caba4720093db2c8d090c53c424d081f632d5a6d9a4729f7b095558c00d",
+    "plugins/expo/skills/expo-ui/agents/openai.yaml": "db588822833dce173eeed3c525cbf2fa3285c84e9304be210a805bf839436986",
+    "plugins/expo/skills/expo-ui/references/drop-in-replacements.md": "eae57574bb7302da3f9b36718803bb83d01cc777680e6273b63b7d6c3497c855",
+    "plugins/expo/skills/expo-ui/references/jetpack-compose.md": "1783f09bc11d3da90a9e917c1b9072947fa137223bc3b1e31a76f95b8f9947bd",
+    "plugins/expo/skills/expo-ui/references/swift-ui.md": "b6ebbe14bf34ac97c7bc083365dcb053f2d08e3b8a68dcf83e458aa8404b75d9",
+    "plugins/expo/skills/expo-ui/references/universal.md": "6aca91a920f41e4d40797718597f9f637c4e3d1290b164e9990446d028ad2390",
+    "plugins/expo/skills/expo-ui/scripts/list-components.js": "fe06cf9e787abb086de0ff58a29158f112b93d4a0b07a45135f8840fa0d43ca1",
+    "plugins/expo/skills/expo-upgrade/SKILL.md": "889fa6914c6549072c35dfb020d93b0b6eb94f88166754d785a0666c600d721e",
+    "plugins/expo/skills/expo-upgrade/agents/openai.yaml": "e8078cf1100f903ba48a05c0f81d8616f3f4a31e9d76c02015d2650ce4cd5017",
+    "plugins/expo/skills/expo-upgrade/references/calendar.md": "fda400d0751e4fefc39d78dd00031f4e11ee22c5af5107e16bc85e998e3af5bb",
+    "plugins/expo/skills/expo-upgrade/references/contacts.md": "9f0a0b18a9b9c80b58516a29dfa45b9f4a909a21c55959ae0769c7c99e1bb1e1",
+    "plugins/expo/skills/expo-upgrade/references/expo-av-to-audio.md": "b455a85555e9af9def3441177006584c01ad93cced95d70a47a430537336f90c",
+    "plugins/expo/skills/expo-upgrade/references/expo-av-to-video.md": "2fe6ffc6a7e8ee41643b0db4cf5f547198e5cd99060d1986660ccce052f6755d",
+    "plugins/expo/skills/expo-upgrade/references/media-library.md": "ede58fd559e9ce78259940c5e080085a26d3243acc3b2aa74038992a56aed83e",
+    "plugins/expo/skills/expo-upgrade/references/native-tabs.md": "bff2b54150e2047173f0c69da0fe9fd005d253b6c841a5ea9b6b393614346c27",
+    "plugins/expo/skills/expo-upgrade/references/new-architecture.md": "61741c21abdd9ff7e45a835b678957d28307d941a847f0e68a3469ad1998b9b0",
+    "plugins/expo/skills/expo-upgrade/references/react-19.md": "17df383ddb3d619022e18cf545bbfc6745f5d3bc1166e3c7c8c2057828694bbd",
+    "plugins/expo/skills/expo-upgrade/references/react-compiler.md": "503f51ca7a7abe080090cf479e0135b677877f6f262bb187457301ca683a5a5f",
+    "plugins/expo/skills/expo-upgrade/references/react-navigation-to-expo-router.md": "aaf6b603b8fa7e9f71724a5fa6149efc13879fe22277b983005c97ddef49a2c2",
+    "plugins/expo/skills/expo-web-to-native/SKILL.md": "55f4bb6d57862f1c0b717311bf0b5c0e8617c3a28d9809444d48cf79f702c7d4",
+    "plugins/expo/skills/expo-web-to-native/agents/openai.yaml": "cec4901d7a83b05a62f2103bc148c8e19e1444e9eec4473197886ecc2f944864",
+    "plugins/expo/skills/expo-web-to-native/references/false-friends.md": "77471ab8787499db71a920d7b10b6e2fe5d7ba6fd51ce198c5c3461b43f77efe",
+    "plugins/expo/skills/expo-web-to-native/references/native-patterns.md": "cc648d30f9171bf9bc845d621601f237770be5ed61031a9de3c0893e0e29d9fd",
+    "plugins/expo/skills/expo-web-to-native/references/run-as-goal.md": "4a42cf0582718d49df284341e41a67ecc8786e8f7da5281ec195d905ad867c85",
+    "plugins/expo/skills/expo-web-to-native/references/verify-on-device.md": "4663172eb348feb3c84b460a415d33a3325fa505e6bd31c07c4bd683c650838f"
+  }
+}

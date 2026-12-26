@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "local_skills": {
+    "gsd-core": {
+      "role": "project planning and phase roadmap authority",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "discover",
+        "core-architecture",
+        "release-pack"
+      ],
+      "required": true
+    },
+    "agent-skills": {
+      "role": "selected engineering method and code review",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "core-architecture",
+        "ui-and-motion",
+        "security-and-perf"
+      ],
+      "required": true
+    },
+    "ui-ux-pro-max": {
+      "role": "design intelligence (palettes, font pairings, UX rules)",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "ui-and-motion"
+      ],
+      "required": true
+    },
+    "design-system": {
+      "role": "3-layer token architecture and component specs",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens"
+      ],
+      "required": false
+    },
+    "brand": {
+      "role": "brand voice, visual identity, and messaging",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens"
+      ],
+      "required": false
+    },
+    "design": {
+      "role": "logos, icons, banners, and visual assets",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "release-pack"
+      ],
+      "required": false
+    },
+    "android-test": {
+      "role": "real Android emulator/device launch, UI tests, screenshots, logs",
+      "stacks": [
+        "flutter",
+        "expo",
+        "react-native",
+        "android-native",
+        "kmp"
+      ],
+      "phases": [
+        "device-qa"
+      ],
+      "required": true
+    },
+    "android-device-hub": {
+      "role": "AVD and physical device hub mirroring",
+      "stacks": [
+        "flutter",
+        "expo",
+        "react-native",
+        "android-native",
+        "kmp"
+      ],
+      "phases": [
+        "device-qa"
+      ],
+      "required": false
+    },
+    "compose-preview": {
+      "role": "Jetpack Compose preview rendering",
+      "stacks": [
+        "android-native"
+      ],
+      "phases": [
+        "ui-and-motion",
+        "device-qa"
+      ],
+      "required": false
+    },
+    "android-cli": {
+      "role": "Android CLI workflows (binary check via doctor)",
+      "stacks": [
+        "android-native",
+        "flutter",
+        "expo",
+        "react-native"
+      ],
+      "phases": [
+        "device-qa",
+        "security-and-perf"
+      ],
+      "required": false
+    },
+    "artemis-android": {
+      "role": "exploratory Android UI automation specialist",
+      "stacks": [
+        "flutter",
+        "expo",
+        "react-native",
+        "android-native",
+        "kmp"
+      ],
+      "phases": [
+        "device-qa"
+      ],
+      "required": false
+    },
+    "reverse-orchestrator": {
+      "role": "static/dynamic APK analysis and post-build inspection",
+      "stacks": [
+        "android-native",
+        "flutter",
+        "expo",
+        "react-native",
+        "kmp"
+      ],
+      "phases": [
+        "discover",
+        "security-and-perf"
+      ],
+      "required": false
+    },
+    "ponytail": {
+      "role": "minimal complete bounded implementation",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "core-architecture"
+      ],
+      "required": false
+    }
+  },
+  "packs": {
+    "brand-identity-skill": {
+      "tier": 1,
+      "source_repo": "fatihaydost/brand-identity-skill",
+      "commit_sha": "4639362602153ddeed49b593dd7f286bfa9627c2",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens"
+      ],
+      "role": "Cohesive brand identity (logo, typography, palette, guidelines kit)",
+      "phase_skills": {
+        "brand-and-tokens": [
+          "brand-identity"
+        ]
+      }
+    },
+    "mobile-design-skills": {
+      "tier": 1,
+      "source_repo": "ivan-magda/mobile-design-skills",
+      "commit_sha": "441999e0a438b9cd7e375540b9ff7f6d98934d40",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "ui-and-motion"
+      ],
+      "role": "Anti-AI-slop Android Material 3 Expressive & iOS Liquid Glass design rules",
+      "phase_skills": {
+        "brand-and-tokens": [
+          "mobile-design-android",
+          "mobile-design-ios"
+        ],
+        "ui-and-motion": [
+          "mobile-design-android",
+          "mobile-design-ios"
+        ]
+      }
+    },
+    "genjutsu": {
+      "tier": 1,
+      "source_repo": "AThevon/genjutsu",
+      "commit_sha": "49f988cbb1a81b83ce9637debc15b025e660a179",
+      "stacks": [
+        "android-native",
+        "kmp",
+        "ios-native"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "ui-and-motion"
+      ],
+      "role": "Visual identity, design audit, Compose/SwiftUI graphics & motion (anti-AI-slop)",
+      "phase_skills": {
+        "brand-and-tokens": [
+          "paint",
+          "design-audit",
+          "tells"
+        ],
+        "ui-and-motion": [
+          "compose-motion",
+          "compose-graphics",
+          "mobile-principles",
+          "motion-principles"
+        ]
+      }
+    },
+    "emilkowalski-skills": {
+      "tier": 1,
+      "source_repo": "emilkowalski/skills",
+      "commit_sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "ui-and-motion"
+      ],
+      "role": "Mobile-native feel, Expo animations, gestures, choreography, layout-shift & animation review",
+      "phase_skills": {
+        "ui-and-motion": [
+          "mobile-native",
+          "animate-expo",
+          "gestures",
+          "animation-performance",
+          "review-animations",
+          "fix-layout-shift",
+          "break-ui"
+        ]
+      }
+    },
+    "flutter-official": {
+      "tier": 1,
+      "source_repo": "flutter/agent-plugins",
+      "commit_sha": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "stacks": [
+        "flutter"
+      ],
+      "phases": [
+        "core-architecture",
+        "ui-and-motion",
+        "device-qa"
+      ],
+      "role": "Official Flutter & Dart team architecture, responsive layout, testing, and routing skills",
+      "phase_skills": {
+        "core-architecture": [
+          "flutter-apply-architecture-best-practices",
+          "flutter-setup-declarative-routing",
+          "flutter-implement-json-serialization",
+          "dart-run-static-analysis",
+          "dart-add-unit-test"
+        ],
+        "ui-and-motion": [
+          "flutter-build-responsive-layout",
+          "flutter-fix-layout-issues",
+          "flutter-add-widget-preview",
+          "flutter-setup-localization"
+        ],
+        "device-qa": [
+          "flutter-add-widget-test",
+          "flutter-add-integration-test"
+        ]
+      }
+    },
+    "flutter-skills-zakaria": {
+      "tier": 1,
+      "source_repo": "zakariaf/Flutter-Skills",
+      "commit_sha": "e073e5ea10c963d2c52ab1e423bd314c28a56154",
+      "stacks": [
+        "flutter"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "core-architecture",
+        "ui-and-motion",
+        "security-and-perf",
+        "release-pack"
+      ],
+      "role": "Production Flutter playbooks: i18n-rtl-l10n, Riverpod 3.x, Drift, motion/haptics, perf & store shipping",
+      "phase_skills": {
+        "brand-and-tokens": [
+          "design-system-structure",
+          "ui-states-and-feedback"
+        ],
+        "core-architecture": [
+          "flutter-architecture",
+          "state-management-riverpod",
+          "persistence-drift",
+          "error-handling-typed-results",
+          "async-safety",
+          "navigation-and-routing"
+        ],
+        "ui-and-motion": [
+          "i18n-rtl-l10n",
+          "motion-and-haptics",
+          "adaptive-layout",
+          "forms-and-input",
+          "accessibility-as-code"
+        ],
+        "security-and-perf": [
+          "flutter-performance",
+          "dependency-hygiene"
+        ],
+        "release-pack": [
+          "release-and-store-shipping",
+          "ci-pipeline-and-gates"
+        ]
+      }
+    },
+    "expo-official": {
+      "tier": 1,
+      "source_repo": "expo/skills",
+      "commit_sha": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "stacks": [
+        "expo"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "core-architecture",
+        "ui-and-motion",
+        "device-qa",
+        "security-and-perf",
+        "release-pack"
+      ],
+      "role": "Official Expo & EAS skills: design system, native UI, animation, router, dev client, stores & updates",
+      "phase_skills": {
+        "brand-and-tokens": [
+          "expo-design-system"
+        ],
+        "core-architecture": [
+          "expo-project-structure",
+          "expo-router",
+          "expo-data-fetching",
+          "expo-dev-client"
+        ],
+        "ui-and-motion": [
+          "expo-native-ui",
+          "expo-ui",
+          "expo-animation"
+        ],
+        "device-qa": [
+          "eas-simulator",
+          "expo-dev-client"
+        ],
+        "security-and-perf": [
+          "expo-upgrade",
+          "eas-observe"
+        ],
+        "release-pack": [
+          "eas-app-stores",
+          "eas-update",
+          "eas-workflows"
+        ]
+      }
+    },
+    "callstack-rn": {
+      "tier": 1,
+      "source_repo": "callstackincubator/agent-skills",
+      "commit_sha": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "stacks": [
+        "expo",
+        "react-native"
+      ],
+      "phases": [
+        "core-architecture",
+        "security-and-perf",
+        "release-pack"
+      ],
+      "role": "Production React Native best practices, navigation, upgrades & GitHub Actions",
+      "phase_skills": {
+        "core-architecture": [
+          "react-navigation",
+          "create-react-native-library"
+        ],
+        "security-and-perf": [
+          "react-native-best-practices",
+          "upgrading-react-native"
+        ],
+        "release-pack": [
+          "github-actions"
+        ]
+      }
+    },
+    "android-official": {
+      "tier": 1,
+      "source_repo": "android/skills",
+      "commit_sha": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+      "stacks": [
+        "android-native",
+        "kmp"
+      ],
+      "phases": [
+        "core-architecture",
+        "ui-and-motion",
+        "device-qa",
+        "security-and-perf",
+        "release-pack"
+      ],
+      "role": "Official Google Android skills: Compose performance, Navigation 3, ANR/R8/Bitmap, security & Play",
+      "phase_skills": {
+        "core-architecture": [
+          "navigation-3",
+          "navigation-event",
+          "testing-setup"
+        ],
+        "ui-and-motion": [
+          "adaptive",
+          "jetpack-compose-performance"
+        ],
+        "device-qa": [
+          "testing-setup"
+        ],
+        "security-and-perf": [
+          "anr-audit-and-fix",
+          "bitmap-memory-analyzer",
+          "r8-analyzer",
+          "android-intent-security",
+          "android-permissions-security",
+          "android-jni-security"
+        ],
+        "release-pack": [
+          "play-policy-insights",
+          "play-billing-library-version-upgrade",
+          "engage-sdk-integration"
+        ]
+      }
+    },
+    "jetpack-compose-skills": {
+      "tier": 1,
+      "source_repo": "anhvt52/jetpack-compose-skills",
+      "commit_sha": "6d86fdc95d2b7ffcbd48d4c1c628a1c69f781648",
+      "stacks": [
+        "android-native"
+      ],
+      "phases": [
+        "core-architecture",
+        "ui-and-motion"
+      ],
+      "role": "Daily Jetpack Compose best practices & review rules complementing official android/skills",
+      "phase_skills": {
+        "core-architecture": [
+          "modern-jetpack-compose"
+        ],
+        "ui-and-motion": [
+          "modern-jetpack-compose"
+        ]
+      }
+    },
+    "mobile-security-skills": {
+      "tier": 1,
+      "source_repo": "dweinstein/mobile-security-skills",
+      "commit_sha": "5ed153ab38efd0d0a635670faa56c41fe862dd55",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "security-and-perf"
+      ],
+      "role": "OWASP MASVS/MASTG mobile security checklist, storage, auth, crypto, network & privacy audit",
+      "phase_skills": {
+        "security-and-perf": [
+          "masvs-checklist",
+          "secure-storage-audit",
+          "auth-assessment",
+          "network-security-check",
+          "platform-interaction-review",
+          "privacy-audit",
+          "crypto-review"
+        ]
+      }
+    },
+    "app-store-screenshot": {
+      "tier": 1,
+      "source_repo": "zaferayan/app-store-screenshot-skill",
+      "commit_sha": "fc25616b4fefc56bfa8f9d40417d34fa3cf3321e",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "release-pack"
+      ],
+      "role": "Pixel-exact Google Play & App Store promotional screenshots without altering original app UI",
+      "phase_skills": {
+        "release-pack": [
+          "app-store-screenshot"
+        ]
+      }
+    },
+    "margelo-rn": {
+      "tier": 2,
+      "source_repo": "margelo/react-native-skills",
+      "stacks": [
+        "expo",
+        "react-native"
+      ],
+      "phases": [
+        "core-architecture",
+        "security-and-perf"
+      ],
+      "conditional_on": [
+        "native-high-perf"
+      ],
+      "role": "High-performance Nitro modules, MMKV, Nitro SQLite, Nitro Fetch & VisionCamera"
+    },
+    "firebase-official": {
+      "tier": 2,
+      "source_repo": "firebase/agent-skills",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "core-architecture",
+        "security-and-perf"
+      ],
+      "conditional_on": [
+        "firebase"
+      ],
+      "role": "Official Firebase backend/auth/FCM/Firestore skills"
+    },
+    "supabase-official": {
+      "tier": 2,
+      "source_repo": "supabase/agent-skills",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "core-architecture",
+        "security-and-perf"
+      ],
+      "conditional_on": [
+        "supabase"
+      ],
+      "role": "Official Supabase Postgres/Auth/Storage skills"
+    },
+    "impeccable-polish": {
+      "tier": 2,
+      "source_repo": "pbakaus/impeccable",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "ui-and-motion"
+      ],
+      "conditional_on": [
+        "visual-polish"
+      ],
+      "role": "Design critique/audit/polish vocabulary (audit before installing)"
+    },
+    "logo-design-skill": {
+      "tier": 2,
+      "source_repo": "kaankiziltug/logo-design-skill",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens"
+      ],
+      "conditional_on": [
+        "new-logo"
+      ],
+      "role": "SVG logo craft & 1,400+ logo reference library"
+    },
+    "pixel2motion": {
+      "tier": 2,
+      "source_repo": "nolangz/pixel2motion",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "ui-and-motion"
+      ],
+      "conditional_on": [
+        "animated-splash"
+      ],
+      "role": "Raster logo to smooth SVG animation for splash/onboarding"
+    },
+    "oil-ui": {
+      "tier": 2,
+      "source_repo": "oil-oil/oil-ui",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens"
+      ],
+      "conditional_on": [
+        "multi-direction-explore"
+      ],
+      "role": "Side-by-side UI direction comparison & screenshot refinement"
+    },
+    "craft-states": {
+      "tier": 2,
+      "source_repo": "diego3g/craft",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "brand-and-tokens",
+        "ui-and-motion"
+      ],
+      "conditional_on": [
+        "all-state-spec"
+      ],
+      "role": "Design brief & full loading/empty/error/content state coverage"
+    },
+    "kmp-skills": {
+      "tier": 2,
+      "source_repo": "Kushpawan/kmp-mobile-skills",
+      "stacks": [
+        "kmp"
+      ],
+      "phases": [
+        "core-architecture",
+        "device-qa",
+        "release-pack"
+      ],
+      "conditional_on": [
+        "kmp"
+      ],
+      "role": "Kotlin Multiplatform Android+iOS build, debug & ship skills"
+    },
+    "swiftui-agent-skill": {
+      "tier": 2,
+      "source_repo": "twostraws/SwiftUI-Agent-Skill",
+      "stacks": [
+        "ios-native"
+      ],
+      "phases": [
+        "core-architecture",
+        "ui-and-motion"
+      ],
+      "conditional_on": [
+        "ios-host"
+      ],
+      "role": "Modern SwiftUI best practices (requires macOS/Xcode for build verification)"
+    },
+    "nanobanana-aso": {
+      "tier": 2,
+      "source_repo": "chawlaaditya/NanoBananaASO",
+      "stacks": [
+        "all"
+      ],
+      "phases": [
+        "release-pack"
+      ],
+      "conditional_on": [
+        "aso-campaign"
+      ],
+      "role": "Store listing & ASO visual optimization"
+    },
+    "reactnative-skills-zakaria": {
+      "tier": 2,
+      "source_repo": "zakariaf/ReactNative-Skills",
+      "stacks": [
+        "expo",
+        "react-native"
+      ],
+      "phases": [
+        "core-architecture",
+        "ui-and-motion",
+        "release-pack"
+      ],
+      "conditional_on": [
+        "rn-checkers"
+      ],
+      "role": "79 self-verifying RN/Expo skills with zero-dependency checker scripts & RTL"
+    }
+  },
+  "fallback_catalogs": [
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "mode": "search-only",
+      "purpose": "3,946+ reusable agent skills (AAS Core local discovery) for niche gaps not in Tiers 1-2"
+    },
+    {
+      "repo": "bergside/awesome-design-skills",
+      "mode": "search-only",
+      "purpose": "Curated index of 67 DESIGN.md and SKILL.md design references"
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "obra/superpowers",
+      "reason": "Parallel workflow manager competing with rahbar + gsd-core + agent-skills."
+    },
+    {
+      "repo": "garrytan/gstack",
+      "reason": "Parallel workflow manager competing with rahbar + gsd-core; only evidence-gate concepts borrowed."
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "reason": "Overlaps genjutsu + mobile-design-skills + oil-ui/impeccable."
+    },
+    {
+      "repo": "alchaincyf/huashu-design",
+      "reason": "Heavy multi-purpose suite (decks, social, web); unnecessary alongside installed design skills."
+    },
+    {
+      "repo": "referodesign/refero_skill",
+      "reason": "Live research requires a paid Refero account."
+    },
+    {
+      "repo": "Ludi-Herry/mobile-design-system-skill",
+      "reason": "Not installed raw (Chinese docs); core mobile ergonomics distilled into references/visual-gates.md."
+    }
+  ]
+}

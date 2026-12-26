@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "pack_id": "flutter-skills-zakaria",
+  "source_repo": "zakariaf/Flutter-Skills",
+  "commit_sha": "e073e5ea10c963d2c52ab1e423bd314c28a56154",
+  "commit_date": "2026-09-23T18:04:20+02:00",
+  "audited_at": "2026-12-25T04:56:43.927326+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "1 critical regex hit was macOS Xcode DerivedData cleanup example in ios-app-store.md. Review hits were Dart Function(...) type signatures. Includes i18n-rtl-l10n.",
+  "licenses": [
+    "LICENSE"
+  ],
+  "skills": [
+    {
+      "path": "skills/accessibility-as-code/SKILL.md",
+      "name": "accessibility-as-code"
+    },
+    {
+      "path": "skills/adaptive-layout/SKILL.md",
+      "name": "adaptive-layout"
+    },
+    {
+      "path": "skills/ads-and-iap-monetization/SKILL.md",
+      "name": "ads-and-iap-monetization"
+    },
+    {
+      "path": "skills/app-startup-and-bootstrap/SKILL.md",
+      "name": "app-startup-and-bootstrap"
+    },
+    {
+      "path": "skills/async-safety/SKILL.md",
+      "name": "async-safety"
+    },
+    {
+      "path": "skills/ci-pipeline-and-gates/SKILL.md",
+      "name": "ci-pipeline-and-gates"
+    },
+    {
+      "path": "skills/codegen-and-toolchain/SKILL.md",
+      "name": "codegen-and-toolchain"
+    },
+    {
+      "path": "skills/custom-canvas-and-gestures/SKILL.md",
+      "name": "custom-canvas-and-gestures"
+    },
+    {
+      "path": "skills/dart3-idioms-and-coding-standards/SKILL.md",
+      "name": "dart3-idioms-and-coding-standards"
+    },
+    {
+      "path": "skills/dartdoc-conventions/SKILL.md",
+      "name": "dartdoc-conventions"
+    },
+    {
+      "path": "skills/data-export-and-restore/SKILL.md",
+      "name": "data-export-and-restore"
+    },
+    {
+      "path": "skills/dependency-hygiene/SKILL.md",
+      "name": "dependency-hygiene"
+    },
+    {
+      "path": "skills/design-review-workflow/SKILL.md",
+      "name": "design-review-workflow"
+    },
+    {
+      "path": "skills/design-system-structure/SKILL.md",
+      "name": "design-system-structure"
+    },
+    {
+      "path": "skills/error-handling-typed-results/SKILL.md",
+      "name": "error-handling-typed-results"
+    },
+    {
+      "path": "skills/flutter-architecture/SKILL.md",
+      "name": "flutter-architecture"
+    },
+    {
+      "path": "skills/flutter-conventions-index/SKILL.md",
+      "name": "flutter-conventions-index"
+    },
+    {
+      "path": "skills/flutter-performance/SKILL.md",
+      "name": "flutter-performance"
+    },
+    {
+      "path": "skills/forms-and-input/SKILL.md",
+      "name": "forms-and-input"
+    },
+    {
+      "path": "skills/i18n-rtl-l10n/SKILL.md",
+      "name": "i18n-rtl-l10n"
+    },
+    {
+      "path": "skills/lint-and-style-config/SKILL.md",
+      "name": "lint-and-style-config"
+    },
+    {
+      "path": "skills/local-notifications-scheduler/SKILL.md",
+      "name": "local-notifications-scheduler"
+    },
+    {
+      "path": "skills/motion-and-haptics/SKILL.md",
+      "name": "motion-and-haptics"
+    },
+    {
+      "path": "skills/naming-conventions/SKILL.md",
+      "name": "naming-conventions"
+    },
+    {
+      "path": "skills/navigation-and-routing/SKILL.md",
+      "name": "navigation-and-routing"
+    },
+    {
+      "path": "skills/persistence-drift/SKILL.md",
+      "name": "persistence-drift"
+    },
+    {
+      "path": "skills/project-structure-and-packages/SKILL.md",
+      "name": "project-structure-and-packages"
+    },
+    {
+      "path": "skills/release-and-store-shipping/SKILL.md",
+      "name": "release-and-store-shipping"
+    },
+    {
+      "path": "skills/run-codegen/SKILL.md",
+      "name": "run-codegen"
+    },
+    {
+      "path": "skills/run-goldens-rebaseline/SKILL.md",
+      "name": "run-goldens-rebaseline"
+    },
+    {
+      "path": "skills/run-migration/SKILL.md",
+      "name": "run-migration"
+    },
+    {
+      "path": "skills/scaffold-feature-module/SKILL.md",
+      "name": "scaffold-feature-module"
+    },
+    {
+      "path": "skills/seeded-determinism-and-golden-vectors/SKILL.md",
+      "name": "seeded-determinism-and-golden-vectors"
+    },
+    {
+      "path": "skills/service-boundary-and-native/SKILL.md",
+      "name": "service-boundary-and-native"
+    },
+    {
+      "path": "skills/state-management-riverpod/SKILL.md",
+      "name": "state-management-riverpod"
+    },
+    {
+      "path": "skills/testing-strategy/SKILL.md",
+      "name": "testing-strategy"
+    },
+    {
+      "path": "skills/ui-states-and-feedback/SKILL.md",
+      "name": "ui-states-and-feedback"
+    },
+    {
+      "path": "skills/value-objects-money-and-units/SKILL.md",
+      "name": "value-objects-money-and-units"
+    },
+    {
+      "path": "skills/widget-composition/SKILL.md",
+      "name": "widget-composition"
+    },
+    {
+      "path": "skills/widget-golden-and-a11y-testing/SKILL.md",
+      "name": "widget-golden-and-a11y-testing"
+    }
+  ],
+  "files": {
+    "LICENSE": "d1425228b05d147ec214a194d6c8055eee4f41790cd9c26235ea1bfdf546e6b6",
+    "skills/accessibility-as-code/SKILL.md": "a6a72ab70854bb4dac88027c037d030c6a7c773c407811f80f8c9884ffb74b86",
+    "skills/adaptive-layout/SKILL.md": "02eeba532fe6c8e6d2c49d032a5b83ab75cf44f5cffed0885a8c8c5a81147ef9",
+    "skills/adaptive-layout/examples/adaptive_scaffold.dart": "5a8b6ed4fd75ad30544a1e7c3e0f45750348d1bc79614f262ce77e57e05a956a",
+    "skills/adaptive-layout/examples/list_detail_pane.dart": "9b982656c5b5f807dd998c333df45cd34e4d911295d6a4f2309bf3f948eb3f73",
+    "skills/adaptive-layout/references/list-detail-and-navigation.md": "5c72e1326c7ce3e93d49713c6107a20cfcc134d1c59e0c4fc303677b8f8ff429",
+    "skills/adaptive-layout/references/window-size-classes.md": "f82fccd17da028f35bd8b7db4d7895022ebdf36593a03105f9a53a7294bb975e",
+    "skills/adaptive-layout/scripts/check_adaptive.sh": "f5a9cae2763b8d73299809b38de51472b832fc88eb79d2979fc79a84460cccdc",
+    "skills/ads-and-iap-monetization/SKILL.md": "d35cc11f8ca83fda6b91efc768766be32e2a832d9acda1337e80806bcf029029",
+    "skills/ads-and-iap-monetization/examples/rewarded_credit_economy.dart": "b7130d1b9122d65790d8ede417d8322f0daf6f5d1340bae06da7983a0cfd9327",
+    "skills/ads-and-iap-monetization/references/ad-unit-setup.md": "6c32295d23ae09061df993c646d08b605319c414c0105ba03eaca6173cfdbd25",
+    "skills/ads-and-iap-monetization/references/entitlement-and-restore.md": "c1e37123f087410cdd8ff3c4633988f6e4289c611a663dd2145681e5da922194",
+    "skills/ads-and-iap-monetization/scripts/check-release-ad-ids.sh": "ffb324131eb3ea1ef81f505596bdbf6840eae3eb1f8b5efd29c85a25aa7e29ce",
+    "skills/app-startup-and-bootstrap/SKILL.md": "1d79a1acde77367a17e4715a2d09cb86f21d2e80d3f250371d14b5d709caffe3",
+    "skills/async-safety/SKILL.md": "da0ef4f09d0cd82873a69525e426dfd083805bee306221533573e0f31bf789f7",
+    "skills/ci-pipeline-and-gates/SKILL.md": "c73e04a74daa12c3b4d14a4b1b8af234176a12b7e745799584388e7dec47b8f1",
+    "skills/ci-pipeline-and-gates/examples/policy_grep_test.dart": "0c5cede94da395395db05553f082acb72536246549adcaf3328dc9e27e52f53b",
+    "skills/ci-pipeline-and-gates/references/policy-grep-gate.md": "e0a76dc60b0c607c2d1880e3fe73cf630ad070312a2706d5c843a7a39e785249",
+    "skills/ci-pipeline-and-gates/references/workflow-skeleton.md": "cdf6b7b09d8e42b39db45a01dbb61d1ac229eedb736e5008d8d738ec9c22cd15",
+    "skills/ci-pipeline-and-gates/scripts/banned-strings.sh": "ad85a82f82d12e29248efd14f92ec568646ef6c5b240a883aabcc9c350195247",
+    "skills/ci-pipeline-and-gates/scripts/ci-gates.sh": "f08415c59c675024af2e1c677885dad17a8b525718ed9fd48eeae8cd17fd4b74",
+    "skills/codegen-and-toolchain/SKILL.md": "8895e6ef73724b516e90f33801204c1e8a15ac403302c82f91f2d98abb8eae5e",
+    "skills/codegen-and-toolchain/examples/build.yaml": "cec8544baa7bbaf72e4f5a9af7b52d5f5f1eb5cc9caf1ba8f271156fd8bd89a0",
+    "skills/codegen-and-toolchain/examples/gitattributes.example": "c145296370c7ccaa92fdb0a328a516fef51b26c77bc059b1f478f5c771c3077f",
+    "skills/codegen-and-toolchain/references/codegen-scoping.md": "8fdb7333817413a475f16710519a72833c60260cc8642c963fded482e86f6d4b",
+    "skills/codegen-and-toolchain/references/commit-vs-gitignore.md": "bfd771dd74c31b91617f77df42ec105122d26ce2ee42daead4af1acb306f48a0",
+    "skills/codegen-and-toolchain/references/toolchain-and-workspace.md": "9b70975e479e0d55f6b5c145aaaba28667cd30df5c62457d0f9ca80a9d68243e",
+    "skills/codegen-and-toolchain/scripts/check-codegen-hygiene.sh": "4879e8611689db9bb849d959a71129c2ee5b592ea051ff18b86d5f11132511e6",
+    "skills/codegen-and-toolchain/scripts/regen.sh": "494e831bd84f9d828f6e848ddbb8cbe1ad1bd8181443b4fcbcbd7809760d3294",
+    "skills/custom-canvas-and-gestures/SKILL.md": "3aff7d5ee741334fa89e7be03b7b74bbcc372ae388d5f3fdda5de484daae4aab",
+    "skills/custom-canvas-and-gestures/examples/gesture_translator.dart": "af03f2f050c640142f346e654cb800d250b05631b70625ce737528541140862c",
+    "skills/custom-canvas-and-gestures/examples/scene_painter.dart": "36dac50a82e41e30f3d2af0dc95ded535af5007eeffffd129304c852afbe1ca8",
+    "skills/custom-canvas-and-gestures/examples/text_fitter.dart": "dc576c2293b0cbbd3a0dcb3e3c13968b786f4016da2c90c1797730074256166d",
+    "skills/custom-canvas-and-gestures/references/gestures-and-semantics.md": "e35a66f90af2c7fe9372313247b1382f5663834850126490fb3a0cc6d21bb44c",
+    "skills/custom-canvas-and-gestures/references/painter-and-scene.md": "e1e1edd0351437766b1a5c9d25ba39739dd5bc7c6bf26c3d539449b4293ca6f1",
+    "skills/custom-canvas-and-gestures/references/text-and-shapes.md": "1260f6231b4bdbfcab39588d4b6d1496c329a07c42d4d0aa5f62a3bb8ee44362",
+    "skills/custom-canvas-and-gestures/scripts/analyze.sh": "13451bbbcda6b3d2dd4bb3e347ff13b27cb59ee3bbc5752da5b9f0cd649060ce",
+    "skills/custom-canvas-and-gestures/scripts/check_painter_hygiene.sh": "bba750ec8dadad78a8116a0bf1eb24ee525888166aff501ca1370b018a77d268",
+    "skills/dart3-idioms-and-coding-standards/SKILL.md": "79a18c9edfac37850a4668e7d9fec15cf8f9462867438de61ef6cd79783d5bf1",
+    "skills/dart3-idioms-and-coding-standards/examples/immutable_value.dart": "62c29d2d9cdc32b13d983b2bc267d52a15689bf9fd7b6a5f97456408b50dbded",
+    "skills/dart3-idioms-and-coding-standards/examples/sealed_outcome.dart": "b82bcd2949bcf2b9a46c1e9ea948dfb4b30595f7fc16a7eb2e14ed44c5f126c3",
+    "skills/dart3-idioms-and-coding-standards/examples/total_domain_function.dart": "6d5ebb5529426ffc131dd0fe73874aa210b95a8e32f85b23b14b584e80cecc21",
+    "skills/dart3-idioms-and-coding-standards/references/complexity-and-honesty.md": "4a3283f0b34d1ac3cc0702cd818a3309e4239f67333d05fc8fdb659206b4580a",
+    "skills/dart3-idioms-and-coding-standards/references/construct-verdict-table.md": "f6e2550c91cc35853f0fd63b94c5e5bc02a9bd27fcd161a4f351c76a4a0860b9",
+    "skills/dart3-idioms-and-coding-standards/references/immutability-and-equality.md": "2b8a5b0b086dc5f6d21faf31a5f127c375e571af684c4c3c203743a3ea89771f",
+    "skills/dart3-idioms-and-coding-standards/scripts/check-dart3-idioms.sh": "474d138906cded032e5b5533a26ecbb4af1ebb93451cde9beeb79e00142d88ef",
+    "skills/dartdoc-conventions/SKILL.md": "c6913f5986422e3deece5af6d1cc32a6b1e930d50cf2aaac25483159a8f808f8",
+    "skills/data-export-and-restore/SKILL.md": "aacdf149b4d514e7ad61bb152176e2d0db5ec095cdf6481980a1275edecc70aa",
+    "skills/data-export-and-restore/examples/backup_envelope.dart": "78598b193d075af90ffb5402ffce1fba799f0973b124ec19d61eda015109b97a",
+    "skills/data-export-and-restore/examples/csv_writer.dart": "c746a16724bc998df0550270ecbfade2de10467b79f55f74efc8383b58351ced",
+    "skills/data-export-and-restore/references/formats-and-encoding.md": "2a6e3cc21410d046d5b34156d3312e262786d31a41165c1908345b7d38533df0",
+    "skills/data-export-and-restore/references/restore-and-merge-policy.md": "5946b36a8e9c70313c614eaf77b8b2151a2cf929c2af386b484f9d49e7679a62",
+    "skills/dependency-hygiene/SKILL.md": "80524561dd3d7f242a0bb45063653dfc9e48925be0615dea89cf06f534b96436",
+    "skills/dependency-hygiene/examples/vendored_plugin_behind_interface.dart": "2965282ea7dc67e9281a425a7a3f44c637c2fa820477529ac21b59fa1a88ddf1",
+    "skills/dependency-hygiene/references/dependency-gate-and-audit.md": "3fd1e73106c923b827106da9c9af79d7707f47eb1e99b210d0d4e5df7a818c10",
+    "skills/dependency-hygiene/references/sdk-pin-and-lint-include.md": "eeb172af86480bbc2a85d23410fcdc78d6b94d175f4cdf68034149cbc00c7156",
+    "skills/dependency-hygiene/references/vendoring-behind-an-interface.md": "dadbd279c56b496b32ae7365e688914c11b17d97cacadd5f85ab52c15af164be",
+    "skills/dependency-hygiene/scripts/audit-deps.sh": "29986701e16572ba35d0d9fdb718e30f800ae3a32725405127528c2eb5ef0205",
+    "skills/dependency-hygiene/scripts/audit_deps.py": "99f78ed8131bcb1da91e4442840993429f1ddad60571bb5ac326d512a3fb91be",
+    "skills/design-review-workflow/SKILL.md": "3baf0d279f882b691a7f882ead99cf01ea1b5c6dde3e6ceaf6d97fc422b72bcd",
+    "skills/design-system-structure/SKILL.md": "bb9ef18d9f627790801db62447774e12bff0f71d3064ee58a369188d7c724644",
+    "skills/design-system-structure/examples/app_theme.dart": "6aeb047b9595492a2db8a2190a8cdef4f47eb8190faea881ceeb40120a5e9e10",
+    "skills/design-system-structure/examples/reduced_motion.dart": "b90de2a4d282f9ffa0bd76e0189e1d401d6bfd4ee4380148de8dc63fa7642915",
+    "skills/design-system-structure/examples/status_encoding.dart": "0c8deb0dea2d5c1519b6c80e17ea2eda5a4f395bdf7baf3a8d84e5aee7bbc45f",
+    "skills/design-system-structure/references/contrast-and-redundant-encoding.md": "b6641a1a65a661ea4868f2f43ddedbea89d686392de7f2257534809357b8cb51",
+    "skills/design-system-structure/references/motion-and-reduced-motion.md": "c3d27c785e6fe8ccf2b1f7cfed5be29548eab8de67cb241fa1d92df6e6360d12",
+    "skills/design-system-structure/references/token-tiers-and-themeextension.md": "4eb72a2c50ec98b2f2c1356ed08e6403332b26e2b868115ffb7e3ecbcbcbdcb2",
+    "skills/design-system-structure/references/typography-and-fonts.md": "48e40184214805f96bfd21a18deee5d8d71b1da3bef2a81c53a2bac4385ff09e",
+    "skills/design-system-structure/scripts/check_font_bundling.sh": "790ef792ef8287f96c056cb2e20e4ffa599e85182135562f9b0892402a296e6d",
+    "skills/design-system-structure/scripts/check_raw_values.sh": "63959254200bacffca10461a680434d8e59af1ec3def21aaacfea12e86168c0d",
+    "skills/error-handling-typed-results/SKILL.md": "a740e89bf29ccdf97f5fd377938dd380c67f9bf7075b5d507e6bd5a4e0f17378",
+    "skills/error-handling-typed-results/examples/soft_delete_undo.dart": "15e677504f9879777a0cf6077f0aecd7286ebf730c889fe23ea84ffc089a022c",
+    "skills/error-handling-typed-results/examples/transactional_write.dart": "3cf19b1deb803702ccdd94da6697877603b776e35f8cbb5752e5e9ed07faf68f",
+    "skills/error-handling-typed-results/examples/typed_result_boundary.dart": "2166ac158ca7ea6ff2d10874b66c10cce4be80c02c5be9b589736ac5a5f1017c",
+    "skills/error-handling-typed-results/references/mechanism-selection.md": "5f80c6ca07ba9d83ceea56e7e14d0d8dd0a48664db741daa0b8842d5705af357",
+    "skills/error-handling-typed-results/references/never-lose-data.md": "d51fb58ab8970b7dad7b0acec80b0f8a4ed5596c9d01ed0d978d820a81fa4626",
+    "skills/error-handling-typed-results/references/result-failure-spine.md": "0493b0da8ff6e7c326b2621cf0ddcd3efff6d32f23046120e382f6eabbd14dc5",
+    "skills/error-handling-typed-results/scripts/check-softdelete-parity.sh": "112638cc55f404116c72b3d964446c73c8e6285911d7f8adfbbb8e23c083dd82",
+    "skills/error-handling-typed-results/scripts/check-swallowed-catch.sh": "7b3a23008553f0999f6f438575fb5c423d14dd2ce2aa2cc2af92772bee02844e",
+    "skills/flutter-architecture/SKILL.md": "004ca3fe30229abce3f6e9d2f7e856ec7d70f4fc27ae5ba467fb0ef76f2b14aa",
+    "skills/flutter-architecture/examples/composition_root.dart": "8ee6e781222c95b3cee970878a1584f0f6ee83db4fbc3630c5fd5c66763232f3",
+    "skills/flutter-architecture/examples/feature_slice.dart": "be08bf9301a98b9761fef6188bc951b0e15bf09ada7e83f21c3fc67a2643ce44",
+    "skills/flutter-architecture/references/module-and-layers.md": "da44c1f81a8b2e32ae2f7ecb82ec9bcf5540b92b3ecf55e4d8bde465e5817742",
+    "skills/flutter-architecture/references/right-sizing.md": "32e19e3d833edf5c13180b50f5185dd6afd07b38142ec1b7a2358775b7617b51",
+    "skills/flutter-architecture/references/state-di-riverpod.md": "9da3d368d52209e8625e681156dea427cfdc9e9e4db1105400e7d8bd523a6f6a",
+    "skills/flutter-architecture/scripts/check_architecture.sh": "1d7d027331935f823a044d3895dcef41adb3bc9d7bef3e38f05c1c960ed859af",
+    "skills/flutter-conventions-index/SKILL.md": "5c07fdc822965018179db4d78148eb77665f84fe4ee1692c9b8789ffbe72610e",
+    "skills/flutter-performance/SKILL.md": "af8d763397ffcfb484f5282a0b436b9090d16cc5cd7d0f91b454db3f033e71d4",
+    "skills/forms-and-input/SKILL.md": "51a9fd3f4b420f35ea51e33aec7aa5d335c40a1b77e3de4fd70289581bdce40b",
+    "skills/forms-and-input/examples/async_field_notifier.dart": "c41576bf596958a0284d74490a7e20f819e390afed89ee8bd471c9ccfb507ecc",
+    "skills/forms-and-input/examples/task_form.dart": "c6f219562751405e0ca240980ce54d17a7ca390f87a9320db8e6731a19eefa8e",
+    "skills/forms-and-input/references/focus-and-keyboard.md": "7abbf694bc8d3487287c5bd482d73f5f53c2b0146ca7c7f49f2b163b7ecf5375",
+    "skills/forms-and-input/references/validation-sync-and-async.md": "634505e4861246f55af8f0f8485125cc64adafc6052f2eccb8517b6300186dd6",
+    "skills/forms-and-input/scripts/check_forms.sh": "2f299292a1f140f8f9a34fe122ee16c33a28da0809f1b0e479e500cb118c6c01",
+    "skills/i18n-rtl-l10n/SKILL.md": "508ae6ca1c40cf37b07e43431fa0bb2012f1f89a5f78a86ccfef4376eb15615e",
+    "skills/i18n-rtl-l10n/examples/directional_widget.dart": "7e2619eac6f078504b3e431faa978ee30bfebe485576488515bb8a9191d15b5e",
+    "skills/i18n-rtl-l10n/examples/numeral_normalizer.dart": "3fb907c3a8887c812ad4a5c7063ffef0a2ef3253399230953b00e9ff5868f451",
+    "skills/i18n-rtl-l10n/examples/unsupported_locale_delegates.dart": "83cf1f89baef68fd28646b75fd6cdb138441150600dfc60ff559716a109a22b7",
+    "skills/i18n-rtl-l10n/references/arb-and-icu.md": "aaf963651f3a79af075329446805ea0ae2faa4085a503c873cdb1823fe653eda",
+    "skills/i18n-rtl-l10n/references/numerals-and-calendars.md": "1883893da3c6c53de0a33d738f572d1f6880761b9f2149b4029722bf97dd62d6",
+    "skills/i18n-rtl-l10n/references/rtl-and-bidi.md": "c2b4e11ad8f388faa1385ad44530f082c8244968ea2c5136ae447f3750eb0782",
+    "skills/i18n-rtl-l10n/references/unsupported-locales.md": "b8ea36f3f91e05ebbdf845ec52290acfc7f3b67b6635cc0f061b1722e3861243",
+    "skills/i18n-rtl-l10n/scripts/check_arb_parity.sh": "49d444f18d20c84d996e6029e1b7f7a03e7d580be6409ba9931ce7fd4acefb6f",
+    "skills/i18n-rtl-l10n/scripts/check_i18n_bans.sh": "7e9b9df4672817afe85e98b71fa299c9eda12498b2b97632dc778c06ea4e91c0",
+    "skills/lint-and-style-config/SKILL.md": "760c2f77d7f575131c3ded1f36e89491b13ec5706108bb8ee79005691c01650b",
+    "skills/lint-and-style-config/examples/analysis_options.yaml": "1353abdfb0ba2cc8f6b4df51a8be24ec3d367a0f66ca96c735dd198afc997ea9",
+    "skills/lint-and-style-config/examples/callback_future_hole.dart": "0a395a276f85be2c2b4bd1b69bdf39251d4b6964d05329c329308622741d5fe6",
+    "skills/lint-and-style-config/references/config-mechanics.md": "6a7db707e8724cf3c929b67793c17e95e874c4cb71aa11f76b599ee579e88d60",
+    "skills/lint-and-style-config/references/rule-catalog.md": "af9ebbd1d9f014f047033c69bbc8c0b71ca6b6ff4ed3f9ad0e7e7b92a59e2eab",
+    "skills/lint-and-style-config/scripts/lint-gates.sh": "02a2cf9314426a838386ac86b84d47323bad4f813f0de3fc4e7387714c2cabfd",
+    "skills/lint-and-style-config/scripts/verify-include-pin.sh": "99358cd4557b3d467d0bffa55a08ae0be7628b52e1d02360ba39103189941d19",
+    "skills/local-notifications-scheduler/SKILL.md": "00250f0b431eef1a5c2f1d924aa51631f22d9c23b60e11327d3c771f47be767b",
+    "skills/local-notifications-scheduler/examples/fake_notification_gateway.dart": "b005ca4b9c1f02b4780b1b709c4ea0ba2c5aa220a3a8d34d69a650c6eafd6ff4",
+    "skills/local-notifications-scheduler/examples/notification_gateway.dart": "0e44fb32beb0483b4598d8ba6696c686fc47cb7419309020262eebc1c141a28d",
+    "skills/local-notifications-scheduler/examples/sync_notifications.dart": "ee7cdf92ec0d711d20a8c4b43461d80ab9045aa2f42cf8fd4752392ed9b41efb",
+    "skills/local-notifications-scheduler/references/notification-gateway-port.md": "92e9ca795c9da99e848afa1cfa1bd9957db5d2005e81c98cc500275265977714",
+    "skills/local-notifications-scheduler/references/platform-boot-exact-alarms-oem.md": "4ffa33af0b7b29b1a9d6f58e313ce2c2518dd125d67486cb2de00798108e411d",
+    "skills/local-notifications-scheduler/references/scheduler-and-recurrence-rules.md": "371d8bf90dfc7df67e290fbea3e434017cc7e6f5405ec0dafcf361d1bbf0f59e",
+    "skills/local-notifications-scheduler/scripts/check-adhoc-schedule-calls.sh": "2279a9d9bc7a37900d35a4f64e81ca8baa24b35c7f09de2e154461fe73b3b441",
+    "skills/local-notifications-scheduler/scripts/check-manifest-permissions.sh": "b6033e4b533260e406a49ec77a71fdd3eac5c768c00e743df0f15142b4c88608",
+    "skills/local-notifications-scheduler/scripts/check-scheduler-purity.sh": "fadb151f78f30fe809aa4a9ba03112642ab7666c48a1a892356009d2d7181b62",
+    "skills/local-notifications-scheduler/scripts/check-single-fln-import.sh": "c7ec5ec28318db6157b9b95eb95b15dae2d0b1e0f9c214295247e4631bb974b0",
+    "skills/motion-and-haptics/SKILL.md": "62c24032eeeece7cba83d8f1ff2a9131fe2ac8d6c376f430852ad657b81cdbe4",
+    "skills/motion-and-haptics/references/moment-catalog.md": "2834e8e9edce6c82e6321178202d100093a53520389fa58c21e7aeb3401442f2",
+    "skills/naming-conventions/SKILL.md": "4195d98ac3c343ed5884bbb313b0483b47f53908bd58d1fd9f9825b62efb406c",
+    "skills/navigation-and-routing/SKILL.md": "67c4dacc51cf0616ff36c1dee21409896ed2b07690d3aa6fa7f6c8d88837536f",
+    "skills/navigation-and-routing/examples/app_router.dart": "614a6b1bef57bba7c869d5e574b33b759296678f4a38ca53f5ff6ef403c89421",
+    "skills/navigation-and-routing/examples/auth_redirect.dart": "e8ffa7bd1c7eb47ebbb26eec3fcbeb67ecc9b9e2dac9700292729bb33e87aa4b",
+    "skills/navigation-and-routing/examples/shell_scaffold.dart": "a1c05bdf87eb4782e19e7151af59a4d50c01b199e7270e8ec8cf2b0402fa1750",
+    "skills/navigation-and-routing/references/go-router-config.md": "7131933a7e0305859c46e5ea5f6cf17bd38017345b8c665595539f43222cbebf",
+    "skills/navigation-and-routing/references/guards-and-redirects.md": "19e85f53d90a53a9efe32dedf6212c63adc5eb2bf1f39f895fc4658759f06445",
+    "skills/navigation-and-routing/references/shells-and-deep-links.md": "4d9ab300082572804e606fa87a9cc48ce059803863b305d1be64c19b6642d35d",
+    "skills/navigation-and-routing/scripts/check_routing.sh": "fd68332fb632a588f958228effaca97f27733bf4bf5ab0f268f541ce08534934",
+    "skills/persistence-drift/SKILL.md": "38cf65686f2ea3865d05b7da99f1ec6f14b614c34fe28e86efd323b614ffb273",
+    "skills/persistence-drift/examples/in_memory_dao_test.dart": "b11f2a26b51ea6a6360ce67f17cd5c00cfeed7be82aa39a1b6d824975c5bd417",
+    "skills/persistence-drift/examples/scoped_watch_repository.dart": "b3fcbe79533fd87fb3204f29c27a4e46d4764c457bd0319b513a0e473d413690",
+    "skills/persistence-drift/examples/transactional_write.dart": "d03028775a1be23b011fd063379920477f0f8987fba587fd0a89dbacf05f02af",
+    "skills/persistence-drift/references/backup-and-wal.md": "47f886f0078118f6a2e641de20d73ea1d94caa6927fdded97f188fc0e134daae",
+    "skills/persistence-drift/references/persistence-without-drift.md": "0ea13dff2d0d5f8a13b6d3965c9528adab487fe0deddfae3424f0db929b54a80",
+    "skills/persistence-drift/references/schema-and-daos.md": "75b7bf4de5db4c99be6cd86c2ea21e6c779c51650eceaeafc91575c5e3564505",
+    "skills/persistence-drift/scripts/check-drift-confinement.sh": "f3105e7f9d40d67b27329395381c8010b1802587e36328af4b3cb4a07fc6ad15",
+    "skills/persistence-drift/scripts/check-persistence-bans.sh": "e49958436a8641fa26e2db4e6fe1ea79009a40077b6c2c89e1d751283acfdc39",
+    "skills/project-structure-and-packages/SKILL.md": "00cf1e08726825386e06b3db2951480e81b2394fd6f74a88ce456fb0c2cad5dc",
+    "skills/project-structure-and-packages/examples/placement_by_failure.dart": "112378cd11e5e9ba003054dd4b948f9b58484f2c737453a1281b466c774065f3",
+    "skills/project-structure-and-packages/examples/public_api_surface.dart": "5bdd65d427ab001fd8e9faaa8fb7073405510ffc9adcecd08583f54b602168fd",
+    "skills/project-structure-and-packages/references/layering-and-dependencies.md": "20246e97213bdb03f00672953d3ce9d89250773634886522eeee4981ef521609",
+    "skills/project-structure-and-packages/references/single-package-layout.md": "801b1e5e2a9428118e5dea23bc4d7d0186a9fc18036e4aade3a30150c1f92c91",
+    "skills/project-structure-and-packages/references/workspace-and-packages.md": "eecf8e1c89ea32c2077b4b2f2883d2a74e01da297c5dddc4590c40ad84e616fe",
+    "skills/project-structure-and-packages/scripts/check_import_boundaries.sh": "d5a2fca5423ebe2881f356408342cb99a8cc6da741ffa66404381a333591ad8b",
+    "skills/project-structure-and-packages/scripts/check_structure.sh": "f173cafaf7e0fba31a88d7e8815908433db5e2f431a95668a6f9b2ad33b17699",
+    "skills/release-and-store-shipping/SKILL.md": "9bef6393f3772a83c15533832243a38e21a12beed3dbeea5fc8165d5c6a99348",
+    "skills/release-and-store-shipping/references/android-play.md": "8ad4f883d32648dda780408b4cb3a91680594422fd35935b7cc221f843239109",
+    "skills/release-and-store-shipping/references/app-store-connect-submission.md": "6db69c45d21d12c249a25cee8e6d5a447b1bd82b92fb0ab3844bb49946cc6535",
+    "skills/release-and-store-shipping/references/ios-app-store.md": "ca73724500eb94a60ad0ed2530a39cf90c5cdee7c3df87e90fb11fe734dbe1bb",
+    "skills/release-and-store-shipping/references/privacy-permissions-and-claims.md": "d45ad74d7cbb44f202b3dc489e95cd3e4fadfffc9d1691f6f5dd0ec6aa0d7fca",
+    "skills/release-and-store-shipping/scripts/check-ipa-slices.sh": "d1477c5867428c780d32c92053ed6df7e7f828c3f3d989d736e6dac2f37eedd3",
+    "skills/release-and-store-shipping/scripts/check-release-hygiene.sh": "d724983b60ddc8d5e5f6d06e8fb1b50096f8c4f860d44955cc32cd81b9b517bb",
+    "skills/run-codegen/SKILL.md": "985f7db4f6d1fd6dd8843c81da2e94a29b3601eda914302b1291d88e77cfda7b",
+    "skills/run-goldens-rebaseline/SKILL.md": "6a1b3fb84cea38337c953497921b2eb13717a92e1733ed5934f7e7d3bd33ac72",
+    "skills/run-migration/SKILL.md": "2b5c42bfe9abae06cba594d846d249d879bfbb7f59b5b6f860138281623f7924",
+    "skills/scaffold-feature-module/SKILL.md": "9f8f025b47490d7cdab98d0bf83a458b797b95747d32c387a0d0283d790c002f",
+    "skills/scaffold-feature-module/examples/tasks_notifier.dart": "77c9ab878e3a81545a16928da6590c02606a9e7022e7388ec69a2fadbdf9d0e0",
+    "skills/scaffold-feature-module/examples/tasks_screen.dart": "75b0a23eb778124c2127f6c679c670edcf7ed406cbe6f1b26d81eae27f6d3cd8",
+    "skills/scaffold-feature-module/references/add-persisted-record.md": "fe6c86038e439c5b8af8643819d861756828602f2975effc1d5abed2ffc80ded",
+    "skills/scaffold-feature-module/references/anatomy-and-wiring.md": "b997dea189c57295e78e721acb0041ac71bd2d0efbe73e3c30649822bb8c3159",
+    "skills/scaffold-feature-module/references/routing-and-l10n.md": "ae971e56bb2948b3859ead9e415825bc72a3e5414c844782338f183e1478a367",
+    "skills/scaffold-feature-module/scripts/scaffold_feature.sh": "34920e3158cd22ca271ef87ae7bdaba6bb99a4bc26e945fb6acc28efde4ed893",
+    "skills/scaffold-feature-module/scripts/verify_feature.sh": "6efd4dcf25a2ee20606b22adac57fbd2cecc144f8c4f9fddb80780ad7fc6b99d",
+    "skills/seeded-determinism-and-golden-vectors/SKILL.md": "a1f88a38aa047e2225c4e568bf58c1eb2b34429d0f1e5e55a1b555c18f913b30",
+    "skills/seeded-determinism-and-golden-vectors/examples/golden_vectors_test.dart": "1df2a3654e2894839a292e0ed1fabef68760652684e3407e14956f46a2cc598f",
+    "skills/seeded-determinism-and-golden-vectors/examples/seeded_generator.dart": "f7a36316f1df0401a0d6059310fdaadc8508531e5afde4af221c23e6ce34a6b5",
+    "skills/seeded-determinism-and-golden-vectors/references/golden-vectors.md": "6e5d51345b7ff85d303fb141b64fc900cb2d6a8b73680c0e8d39f04653a79b5a",
+    "skills/seeded-determinism-and-golden-vectors/references/seed-derivation.md": "f01e1e176a71dfa816d99b60783e392c5e97850888724c4bc1752443c96f6c0c",
+    "skills/seeded-determinism-and-golden-vectors/scripts/check-determinism-bans.sh": "48dd058cbd3434f083c85f0ccd9d59dd6e7d8eb94ba194812126bf5bf3968cc9",
+    "skills/service-boundary-and-native/SKILL.md": "da19a546412709a55806e7c2fa303a7bcca816d750bcaf89a8a5dd666ed6954c",
+    "skills/service-boundary-and-native/examples/native_gateway.dart": "102736c4937526171965e3a862e2432085417ac73047757fb45036971ab54a19",
+    "skills/service-boundary-and-native/examples/service_boundary.dart": "97ab2a46878808b1013ff0b74faa298c3dacb2d23848698a613e9b782feb5a41",
+    "skills/service-boundary-and-native/references/multi-flavor.md": "a6bef311706046472a6b37883e5d4cac99396200018808726ba7c4ad512e5da5",
+    "skills/service-boundary-and-native/references/native-channels.md": "6ee3194e5e8b8060b1b3f241de1d51a7043913f54cbb5988c2350d32f62c51aa",
+    "skills/service-boundary-and-native/references/service-interface.md": "813e3c5f5a03c4a92e92c716c48c12fae5af51155ba452abfeab236f4e03a8fb",
+    "skills/service-boundary-and-native/scripts/check-flavor-graph.sh": "c094d2f57aca3cd5a707845852df62a1d2cbccc244911a3466ea0060ffd8d383",
+    "skills/service-boundary-and-native/scripts/check-service-boundaries.sh": "654078a1bcc036c38ca8c760d0a714f09fa82bd4be441e6e000acb4c0d5db4b5",
+    "skills/state-management-riverpod/SKILL.md": "9e8f998281745027dac5ac730655439231a84458cf8ebadf27ded6f2e0081fcd",
+    "skills/state-management-riverpod/examples/composition_root.dart": "de8dc019341af42521a66ea7f810a4d163d10bde514d4ad39590d4d80066478e",
+    "skills/state-management-riverpod/examples/task_list_feature.dart": "fdb7c4b74646b878ac9310656e68f5d141060c70b633f35f13bacf62b8cf9972",
+    "skills/state-management-riverpod/references/ownership-and-lifecycle.md": "2dd3aac388bc0b4e67c68d0804bebdbfb10b410bb4b15cb0cee4bb86e439cf11",
+    "skills/state-management-riverpod/references/reads-and-side-effects.md": "c9e9ac6a1af2710eccb20cd7c25febc12298f05b0c43a39bc47e658b897aaa65",
+    "skills/state-management-riverpod/references/riverpod3-api-and-testing.md": "cd5ec172e3f5f811946597ef74e157afbd51d748876acb76104ef07f215893d7",
+    "skills/state-management-riverpod/scripts/ban-legacy-providers.sh": "d6d527431fc7825897d2b719298d5507a1cbc3a9844d9b21072e09df9a4a72b7",
+    "skills/testing-strategy/SKILL.md": "7690a653f86e300b441f6e776a06612c1f5b97d4a71e3f763067e3baced60616",
+    "skills/testing-strategy/examples/allocate_property_test.dart": "26c1003d3dbbf13c5f66a2a56a66c43c89fd2ac4b9bb34c6e1bb21fe6fb27828",
+    "skills/testing-strategy/examples/in_memory_drift_test.dart": "fba7d09d2acf44ee24ae230e1ac63e6a289f6c50ea03056793796a2b31057a8b",
+    "skills/testing-strategy/examples/notifier_container_test.dart": "329a126377a283503288f5fcadde1b9b4b5cda14c89be19902e7396aadb2d532",
+    "skills/testing-strategy/references/coverage-and-budget.md": "99b7ad320cd077668092294a646252f7cef02940da1971fe2329e22798a7155c",
+    "skills/testing-strategy/references/property-and-fakes.md": "d8d71c0b3e231eec7c0c0fc467a947d6f2596ab58ba05ca07a1cdb101bffa4c2",
+    "skills/testing-strategy/references/test-layers.md": "a8d3541fd436441fefe900789875d599df7a60bbabbbeefd45555d9a4f216427",
+    "skills/testing-strategy/scripts/check_test_hygiene.sh": "1a32260a598da04ebbe39ad26debcc6a49132aad9929f71b9ac32856a4382987",
+    "skills/testing-strategy/scripts/run_tests.sh": "b33a4fe3d0e7cc1f1468eff77534e826dd39909bf844aa24792965193f6fe1dd",
+    "skills/ui-states-and-feedback/SKILL.md": "dfe21fbef8129c698fe410e284654c7bcede015188194b4c453d6f2f9279bff7",
+    "skills/ui-states-and-feedback/examples/async_state_view.dart": "d12611625956ed597d37cc3cc02b61dbbb95b347c5d04fee49ca1b8f2d5ea1f3",
+    "skills/value-objects-money-and-units/SKILL.md": "5acad4d85eede54c179524dce5fc126b576f0da2c220255f30cf55b542003dd7",
+    "skills/value-objects-money-and-units/examples/allocate.dart": "0b7d7dd47ee8bc3cd67084e1f5ed3c53520129685a0ec2b92e99052242275642",
+    "skills/value-objects-money-and-units/examples/money.dart": "77fa10f9b64412cb5dba811a893eb75764033990736fcfecd396d6666f9b62a3",
+    "skills/value-objects-money-and-units/references/allocate-and-splitting.md": "da0c2c3e2202b70ca30f1a574dd019dbc09db16bce75a892c24c4f74d6902d03",
+    "skills/value-objects-money-and-units/references/canonical-storage.md": "634b30f1b7700981f206ed6fbb55580e137e4c203136bc6d43f9495b3ca8ab8b",
+    "skills/value-objects-money-and-units/references/domain-model.md": "bd316e46f9a8f6b832c39f712f54a4d797ed5135eec13dcc9b348c8ec2d22349",
+    "skills/value-objects-money-and-units/scripts/check-money-violations.sh": "9aec2603e6a4908465f497fc872171c790fa05833627a2bd8c471fae2ff3c57e",
+    "skills/value-objects-money-and-units/scripts/verify-core.sh": "a0b2fd8ba42567897fc2b60317787ab75d30eb308086e513f5f5ddc05f81874c",
+    "skills/widget-composition/SKILL.md": "b443c4d8843c735621e5fa3a2924d7cbabc027a4acc3d82ef0ae6243fc3f25d7",
+    "skills/widget-composition/examples/feature_view.dart": "4625a0a89fb8f663c08b4034219a39ce03473a9e1ec6a5f52538b740ba9a4116",
+    "skills/widget-composition/examples/structural_grid.dart": "6f8bb95a8d01b3037a30d61b1deb78a07e88f9bbc5828188a5824f42146190ed",
+    "skills/widget-composition/references/rebuild-mechanics.md": "6b7561affb81de26916add3459bb935f2557ac6d465731f7e4bb39232d6041c9",
+    "skills/widget-composition/references/structural-layout.md": "4b4529617d896c9da70dcff0cbbf97ab9a5b83853c8a970d53b23769ff8e5c80",
+    "skills/widget-composition/references/widget-and-data-selection.md": "69eaa7af0944190257b74170e1a4dd6421c3fc079f1c42a39751118c1d0a17ee",
+    "skills/widget-composition/scripts/check-widget-composition.sh": "0f403b57181b6de0a6228c0a2b07457468f0df3b020202b1004a63cdc7da7744",
+    "skills/widget-golden-and-a11y-testing/SKILL.md": "d43312a70163f666ebb0b1afd604a45cf39c948c96e5c42bbca1414e0602ab9e",
+    "skills/widget-golden-and-a11y-testing/examples/a11y_test.dart": "9e14a58896263946346c17ee2b43058e818e149d2ea8ff5f612a15554fa3f44f",
+    "skills/widget-golden-and-a11y-testing/examples/harness.dart": "467a34b02bc720338e5c28469f114d9499d72f471954054093b497f21d0df13f",
+    "skills/widget-golden-and-a11y-testing/examples/overflow_matrix_test.dart": "4aeec3939a00a6f6073f239101c6e016c71fc11e4211b8c801b0a320faa6fd09",
+    "skills/widget-golden-and-a11y-testing/references/a11y-guidelines-and-limits.md": "d54f9a2a3fa44f2ff2e93556fa6be44a68f141061ea967cd72c12a25ad224006",
+    "skills/widget-golden-and-a11y-testing/references/golden-two-lanes.md": "0b1229fdb8c00f8da7453633d734cf60d5d26d285bcce8a89f1644e43be0e6ba",
+    "skills/widget-golden-and-a11y-testing/references/harness-and-mediaquery.md": "d0374e6de5b83e12df7aebb64414e2ce14a491e3ba0fa3ba4eaca4effa38d924",
+    "skills/widget-golden-and-a11y-testing/references/overflow-and-textscale.md": "ce934ba989048cf32cb7769631b66ff60bc8b01bc7d1b45d4b584a01282e1152",
+    "skills/widget-golden-and-a11y-testing/scripts/check-test-hygiene.sh": "e2457881c88b99d53309d51841dbdbceb892c25cd4fc5af1255046a5c79d74ec"
+  }
+}

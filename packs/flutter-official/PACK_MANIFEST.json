@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "pack_id": "flutter-official",
+  "source_repo": "flutter/agent-plugins",
+  "commit_sha": "4525385100af3536abbe04230bcf2fea265ae56d",
+  "commit_date": "2026-12-18T11:10:37-08:00",
+  "audited_at": "2026-12-25T04:56:41.062420+00:00",
+  "audit_status": "passed_static_and_manual_review",
+  "audit_notes": "Official Flutter/Dart team repo. 0 critical hits; excluded .agents/. Review hits were doc/mock code examples (http.Client, Function types).",
+  "licenses": [
+    "LICENSE"
+  ],
+  "skills": [
+    {
+      "path": "skills/dart-add-unit-test/SKILL.md",
+      "name": "dart-add-unit-test"
+    },
+    {
+      "path": "skills/dart-build-cli-app/SKILL.md",
+      "name": "dart-build-cli-app"
+    },
+    {
+      "path": "skills/dart-collect-coverage/SKILL.md",
+      "name": "dart-collect-coverage"
+    },
+    {
+      "path": "skills/dart-fix-runtime-errors/SKILL.md",
+      "name": "dart-fix-runtime-errors"
+    },
+    {
+      "path": "skills/dart-generate-test-mocks/SKILL.md",
+      "name": "dart-generate-test-mocks"
+    },
+    {
+      "path": "skills/dart-migrate-to-checks-package/SKILL.md",
+      "name": "dart-migrate-to-checks-package"
+    },
+    {
+      "path": "skills/dart-resolve-package-conflicts/SKILL.md",
+      "name": "dart-resolve-package-conflicts"
+    },
+    {
+      "path": "skills/dart-run-static-analysis/SKILL.md",
+      "name": "dart-run-static-analysis"
+    },
+    {
+      "path": "skills/dart-setup-ffi-assets/SKILL.md",
+      "name": "dart-setup-ffi-assets"
+    },
+    {
+      "path": "skills/dart-use-doc-examples/SKILL.md",
+      "name": "dart-use-doc-examples"
+    },
+    {
+      "path": "skills/dart-use-ffigen/SKILL.md",
+      "name": "dart-use-ffigen"
+    },
+    {
+      "path": "skills/dart-use-path-package/SKILL.md",
+      "name": "dart-use-path-package"
+    },
+    {
+      "path": "skills/dart-use-pattern-matching/SKILL.md",
+      "name": "dart-use-pattern-matching"
+    },
+    {
+      "path": "skills/dart-use-primary-constructors/SKILL.md",
+      "name": "dart-use-primary-constructors"
+    },
+    {
+      "path": "skills/dart-write-documentation/SKILL.md",
+      "name": "dart-write-documentation"
+    },
+    {
+      "path": "skills/flutter-add-integration-test/SKILL.md",
+      "name": "flutter-add-integration-test"
+    },
+    {
+      "path": "skills/flutter-add-widget-preview/SKILL.md",
+      "name": "flutter-add-widget-preview"
+    },
+    {
+      "path": "skills/flutter-add-widget-test/SKILL.md",
+      "name": "flutter-add-widget-test"
+    },
+    {
+      "path": "skills/flutter-apply-architecture-best-practices/SKILL.md",
+      "name": "flutter-apply-architecture-best-practices"
+    },
+    {
+      "path": "skills/flutter-build-responsive-layout/SKILL.md",
+      "name": "flutter-build-responsive-layout"
+    },
+    {
+      "path": "skills/flutter-fix-layout-issues/SKILL.md",
+      "name": "flutter-fix-layout-issues"
+    },
+    {
+      "path": "skills/flutter-implement-json-serialization/SKILL.md",
+      "name": "flutter-implement-json-serialization"
+    },
+    {
+      "path": "skills/flutter-setup-declarative-routing/SKILL.md",
+      "name": "flutter-setup-declarative-routing"
+    },
+    {
+      "path": "skills/flutter-setup-localization/SKILL.md",
+      "name": "flutter-setup-localization"
+    },
+    {
+      "path": "skills/flutter-use-http-package/SKILL.md",
+      "name": "flutter-use-http-package"
+    }
+  ],
+  "files": {
+    "LICENSE": "02a3ef9e2600eb6b5f2d095c3c5bc7f077fd9f7efc63ac90dc78ba4612a125a1",
+    "skills/dart-add-unit-test/SKILL.md": "e61b333ca8003898cc9d93c4c71b8dc67a4adb4bb0c42c0c56155fb62fa74895",
+    "skills/dart-build-cli-app/SKILL.md": "19fdcece14007c96eb615fa046cda7829e42158f9668a5cd27c053636b7df2d1",
+    "skills/dart-build-cli-app/examples/multi_command_runner.dart": "c39057c060a01ccc7ce9487f1353388404e6ccb0388d8bd864aa96dbb07eafe8",
+    "skills/dart-build-cli-app/examples/single_command_tool.dart": "ed9459c978708ab784b7321818ec4f9cd15959e780090072a4e2e4870b3099d4",
+    "skills/dart-build-cli-app/references/aot_sdk_discovery.md": "ab44a18a968d6c2cf222f31105301a08dbcc08458aae805bf366015c708e724f",
+    "skills/dart-build-cli-app/references/signals_and_terminal.md": "a2db3de29346866b2f9e9f3704a8747d9dda43311f6431ed1225dfad5ff0e805",
+    "skills/dart-collect-coverage/SKILL.md": "12bbbebbb8b5c82a99102182eef0902b814cc7c3a10914519d6804ebd7c8d3c8",
+    "skills/dart-fix-runtime-errors/SKILL.md": "cc2e53250e01d7d25251219d20bb1a5b573a45c4822dd58c990fa43ea5c68925",
+    "skills/dart-generate-test-mocks/SKILL.md": "7c18113d70a0c2bcb60c8e3c77b84611537f0ab5e1753673f7aadc280f668f22",
+    "skills/dart-migrate-to-checks-package/SKILL.md": "b474b1079215d8d332c0afaa4fef99c2a192a1a66093312a298214824d2fec31",
+    "skills/dart-resolve-package-conflicts/SKILL.md": "edafbfd9476abd2162af8b8b846623141905005e0572d8d862fe3dbc6cccee9b",
+    "skills/dart-run-static-analysis/SKILL.md": "398ff879eba5fedf3d2f3d4b77a62456a6b6af6274336f8e03a15af2a166b042",
+    "skills/dart-setup-ffi-assets/SKILL.md": "7f3bdb67fd5d3e88dabed28d2213db5f83d98ef8eb7034ad0b8226e34347b2f1",
+    "skills/dart-use-doc-examples/SKILL.md": "913461022adbe74cebc764c631b2f01525d64f451a7102a8d9bd98273a411821",
+    "skills/dart-use-ffigen/SKILL.md": "1c40a9f989363f2635e9ecb9519ad50fea40f9edf254790c476cfb556f65479a",
+    "skills/dart-use-path-package/SKILL.md": "1f241127e331e4bc5390c41c49daa337409839c76809abf34f83bb1715363118",
+    "skills/dart-use-path-package/examples/cross_platform_paths.dart": "7a2f46305b6d0564d6d0852362dfa5ed76eff0c7e500b83d245bca202e836dc4",
+    "skills/dart-use-path-package/examples/file_system_context.dart": "4dcf608c3fb180fff5372c1bb21c8c0e76085499b8de3353adef51911967d5bb",
+    "skills/dart-use-pattern-matching/SKILL.md": "71df0a5ff422efbccce1c5eb3f1160d80dd5d12f1c0133e9ab8670edba6e0f46",
+    "skills/dart-use-pattern-matching/examples/json_patterns.dart": "a323866b414f2cbd53a39679e9c35c6f796b965d87f6771325b43cb0905076af",
+    "skills/dart-use-primary-constructors/SKILL.md": "b2d55496d4c612ecd130e51bed5e657c77a787fa2e34e6320084d584b88d428f",
+    "skills/dart-write-documentation/SKILL.md": "b5966469437ba775c67454fd7ffdacc8fe30c2e6421523f315a625fc31aabfa7",
+    "skills/flutter-add-integration-test/SKILL.md": "aeafc9c3f4d042dc716e8552c7e706fc8b6cd1add4c98fe632ef3f540f39c86e",
+    "skills/flutter-add-widget-preview/SKILL.md": "978ef454530b3af5b4e6c906a437cc9056bb4b189a0c38fc4f17dbff08f2dec8",
+    "skills/flutter-add-widget-test/SKILL.md": "69737390ed02a4d2df24b0fabd3207119a8d3e55e2a855bcfb681eee65670a10",
+    "skills/flutter-apply-architecture-best-practices/SKILL.md": "4839a3093e3080700c0eb561294038d13ca6c524a29371cd1c4f11dcca2184d9",
+    "skills/flutter-build-responsive-layout/SKILL.md": "125a1097309538590835a21782bafd5638fccc83a70543f58cc35f2b64c491be",
+    "skills/flutter-fix-layout-issues/SKILL.md": "4696e36718f865e80cda6b35e53dd2c10132d8d3273db916e38a4a3977575b58",
+    "skills/flutter-implement-json-serialization/SKILL.md": "8162db52536cf6cecc81536ad23fec58b18249112f3c8d2c842083716d2eea57",
+    "skills/flutter-setup-declarative-routing/SKILL.md": "446295fd61116a25dbd14c73cfa7a8483fdbde059f60f73a513827df60b4bd79",
+    "skills/flutter-setup-localization/SKILL.md": "2e4868acd530edd60228b38cb6fab570bb5ee070fa1e45ae032a3fab242a6bfb",
+    "skills/flutter-use-http-package/SKILL.md": "70128edb8079c930e756d1ea9c360819dca414c451c4811f332ab11c60c4d3a5"
+  }
+}
